@@ -1,0 +1,1899 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-06",
+  "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
+  "totales": {
+    "fondos": 64,
+    "movimiento": 27,
+    "tonos_llamada": 60,
+    "notificaciones": 44
+  },
+  "items": [
+    {
+      "id": "fondo-desierto-1-atardecer",
+      "nombre": "Atardecer en el desierto",
+      "categoria": "Desierto",
+      "tipo": "fondo",
+      "url": "assets/fondos/desierto-1-atardecer.jpg",
+      "miniatura": "assets/fondos/desierto-1-atardecer.jpg",
+      "tamano_bytes": 526662
+    },
+    {
+      "id": "fondo-invierno-3-aurora-lago",
+      "nombre": "Aurora boreal sobre lago helado",
+      "categoria": "Invierno",
+      "tipo": "fondo",
+      "url": "assets/fondos/invierno-3-aurora-lago.jpg",
+      "miniatura": "assets/fondos/invierno-3-aurora-lago.jpg",
+      "tamano_bytes": 599975
+    },
+    {
+      "id": "fondo-autos-3-clasico",
+      "nombre": "Auto clásico rojo",
+      "categoria": "Autos",
+      "tipo": "fondo",
+      "url": "assets/fondos/autos-3-clasico.jpg",
+      "miniatura": "assets/fondos/autos-3-clasico.jpg",
+      "tamano_bytes": 608794
+    },
+    {
+      "id": "fondo-oceano-4-ballena-azul",
+      "nombre": "Ballena azul en el océano",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-4-ballena-azul.jpg",
+      "miniatura": "assets/fondos/oceano-4-ballena-azul.jpg",
+      "tamano_bytes": 457199
+    },
+    {
+      "id": "fondo-naturaleza-7-bosque-bambu",
+      "nombre": "Bosque de bambú al amanecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-7-bosque-bambu.jpg",
+      "miniatura": "assets/fondos/naturaleza-7-bosque-bambu.jpg",
+      "tamano_bytes": 800323
+    },
+    {
+      "id": "fondo-fantasia-1-bosque-hongos",
+      "nombre": "Bosque de hongos",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-1-bosque-hongos.jpg",
+      "miniatura": "assets/fondos/fantasia-1-bosque-hongos.jpg",
+      "tamano_bytes": 635091
+    },
+    {
+      "id": "fondo-naturaleza-5-bosque-nevado",
+      "nombre": "Bosque nevado al amanecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-5-bosque-nevado.jpg",
+      "miniatura": "assets/fondos/naturaleza-5-bosque-nevado.jpg",
+      "tamano_bytes": 762063
+    },
+    {
+      "id": "fondo-animales-4-buho-nieve",
+      "nombre": "Búho en la nieve",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-4-buho-nieve.jpg",
+      "miniatura": "assets/fondos/animales-4-buho-nieve.jpg",
+      "tamano_bytes": 454548
+    },
+    {
+      "id": "fondo-cafe-1-lluvia-ventana",
+      "nombre": "Cafetería con lluvia en la ventana",
+      "categoria": "Café",
+      "tipo": "fondo",
+      "url": "assets/fondos/cafe-1-lluvia-ventana.jpg",
+      "miniatura": "assets/fondos/cafe-1-lluvia-ventana.jpg",
+      "tamano_bytes": 472508
+    },
+    {
+      "id": "fondo-ciudad-2-calle-lluviosa",
+      "nombre": "Calle lluviosa con reflejos",
+      "categoria": "Ciudad nocturna",
+      "tipo": "fondo",
+      "url": "assets/fondos/ciudad-2-calle-lluviosa.jpg",
+      "miniatura": "assets/fondos/ciudad-2-calle-lluviosa.jpg",
+      "tamano_bytes": 660636
+    },
+    {
+      "id": "fondo-neon-1",
+      "nombre": "Callejón neón",
+      "categoria": "Neón",
+      "tipo": "fondo",
+      "url": "assets/fondos/neon-1.jpg",
+      "miniatura": "assets/fondos/neon-1.jpg",
+      "tamano_bytes": 669786
+    },
+    {
+      "id": "fondo-ciudad-nocturna-1-callejon-neon",
+      "nombre": "Callejón neón de noche",
+      "categoria": "Ciudad nocturna",
+      "tipo": "fondo",
+      "url": "assets/fondos/ciudad-nocturna-1-callejon-neon.jpg",
+      "miniatura": "assets/fondos/ciudad-nocturna-1-callejon-neon.jpg",
+      "tamano_bytes": 748445
+    },
+    {
+      "id": "fondo-naturaleza-6-girasoles",
+      "nombre": "Campo de girasoles al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-6-girasoles.jpg",
+      "miniatura": "assets/fondos/naturaleza-6-girasoles.jpg",
+      "tamano_bytes": 565922
+    },
+    {
+      "id": "fondo-naturaleza-10-lavanda-atardecer",
+      "nombre": "Campo de lavanda al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-10-lavanda-atardecer.jpg",
+      "miniatura": "assets/fondos/naturaleza-10-lavanda-atardecer.jpg",
+      "tamano_bytes": 705642
+    },
+    {
+      "id": "fondo-naturaleza-11-tulipanes-amanecer",
+      "nombre": "Campo de tulipanes al amanecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-11-tulipanes-amanecer.jpg",
+      "miniatura": "assets/fondos/naturaleza-11-tulipanes-amanecer.jpg",
+      "tamano_bytes": 378976
+    },
+    {
+      "id": "fondo-naturaleza-3-cascada",
+      "nombre": "Cascada en la selva",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-3-cascada.jpg",
+      "miniatura": "assets/fondos/naturaleza-3-cascada.jpg",
+      "tamano_bytes": 854305
+    },
+    {
+      "id": "fondo-fantasia-1-castillo",
+      "nombre": "Castillo flotante entre nubes",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-1-castillo.jpg",
+      "miniatura": "assets/fondos/fantasia-1-castillo.jpg",
+      "tamano_bytes": 489304
+    },
+    {
+      "id": "fondo-naturaleza-9-cerezos-atardecer",
+      "nombre": "Cerezos en flor al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-9-cerezos-atardecer.jpg",
+      "miniatura": "assets/fondos/naturaleza-9-cerezos-atardecer.jpg",
+      "tamano_bytes": 829717
+    },
+    {
+      "id": "fondo-futurista-1-ciudad",
+      "nombre": "Ciudad futurista",
+      "categoria": "Futurista",
+      "tipo": "fondo",
+      "url": "assets/fondos/futurista-1-ciudad.jpg",
+      "miniatura": "assets/fondos/futurista-1-ciudad.jpg",
+      "tamano_bytes": 736915
+    },
+    {
+      "id": "fondo-espacio-4-cohete",
+      "nombre": "Cohete despegando entre estrellas",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-4-cohete.jpg",
+      "miniatura": "assets/fondos/espacio-4-cohete.jpg",
+      "tamano_bytes": 416052
+    },
+    {
+      "id": "fondo-animales-3-colibri",
+      "nombre": "Colibrí",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-3-colibri.jpg",
+      "miniatura": "assets/fondos/animales-3-colibri.jpg",
+      "tamano_bytes": 492470
+    },
+    {
+      "id": "fondo-fantasia-3-cueva-cristal",
+      "nombre": "Cueva de cristal luminosa",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-3-cueva-cristal.jpg",
+      "miniatura": "assets/fondos/fantasia-3-cueva-cristal.jpg",
+      "tamano_bytes": 741678
+    },
+    {
+      "id": "fondo-montanas-1-cumbre",
+      "nombre": "Cumbre al amanecer",
+      "categoria": "Montañas",
+      "tipo": "fondo",
+      "url": "assets/fondos/montanas-1-cumbre.jpg",
+      "miniatura": "assets/fondos/montanas-1-cumbre.jpg",
+      "tamano_bytes": 672812
+    },
+    {
+      "id": "fondo-autos-1",
+      "nombre": "Deportivo nocturno",
+      "categoria": "Autos",
+      "tipo": "fondo",
+      "url": "assets/fondos/autos-1.jpg",
+      "miniatura": "assets/fondos/autos-1.jpg",
+      "tamano_bytes": 496796
+    },
+    {
+      "id": "fondo-fantasia-2-dragon-fuego",
+      "nombre": "Dragón de fuego",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-2-dragon-fuego.jpg",
+      "miniatura": "assets/fondos/fantasia-2-dragon-fuego.jpg",
+      "tamano_bytes": 424035
+    },
+    {
+      "id": "fondo-naturaleza-4-dunas",
+      "nombre": "Dunas del desierto al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-4-dunas.jpg",
+      "miniatura": "assets/fondos/naturaleza-4-dunas.jpg",
+      "tamano_bytes": 527739
+    },
+    {
+      "id": "fondo-deportes-1-estadio",
+      "nombre": "Estadio de fútbol de noche",
+      "categoria": "Deportes",
+      "tipo": "fondo",
+      "url": "assets/fondos/deportes-1-estadio.jpg",
+      "miniatura": "assets/fondos/deportes-1-estadio.jpg",
+      "tamano_bytes": 577499
+    },
+    {
+      "id": "fondo-oceano-2-faro-atardecer",
+      "nombre": "Faro en la costa al atardecer",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-2-faro-atardecer.jpg",
+      "miniatura": "assets/fondos/oceano-2-faro-atardecer.jpg",
+      "tamano_bytes": 550500
+    },
+    {
+      "id": "fondo-animales-5-gato-negro",
+      "nombre": "Gato negro",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-5-gato-negro.jpg",
+      "miniatura": "assets/fondos/animales-5-gato-negro.jpg",
+      "tamano_bytes": 509398
+    },
+    {
+      "id": "fondo-aventura-1-globo",
+      "nombre": "Globo aerostático al amanecer",
+      "categoria": "Aventura",
+      "tipo": "fondo",
+      "url": "assets/fondos/aventura-1-globo.jpg",
+      "miniatura": "assets/fondos/aventura-1-globo.jpg",
+      "tamano_bytes": 457048
+    },
+    {
+      "id": "fondo-anime-2-guerrera",
+      "nombre": "Guerrera original con espada",
+      "categoria": "Anime",
+      "tipo": "fondo",
+      "url": "assets/fondos/anime-2-guerrera.jpg",
+      "miniatura": "assets/fondos/anime-2-guerrera.jpg",
+      "tamano_bytes": 692352
+    },
+    {
+      "id": "fondo-anime-1",
+      "nombre": "Guerrero al atardecer",
+      "categoria": "Anime",
+      "tipo": "fondo",
+      "url": "assets/fondos/anime-1.jpg",
+      "miniatura": "assets/fondos/anime-1.jpg",
+      "tamano_bytes": 753553
+    },
+    {
+      "id": "fondo-musica-1-guitarra",
+      "nombre": "Guitarra bajo las estrellas",
+      "categoria": "Música",
+      "tipo": "fondo",
+      "url": "assets/fondos/musica-1-guitarra.jpg",
+      "miniatura": "assets/fondos/musica-1-guitarra.jpg",
+      "tamano_bytes": 562215
+    },
+    {
+      "id": "fondo-flores-1-jardin",
+      "nombre": "Jardín de flores",
+      "categoria": "Flores",
+      "tipo": "fondo",
+      "url": "assets/fondos/flores-1-jardin.jpg",
+      "miniatura": "assets/fondos/flores-1-jardin.jpg",
+      "tamano_bytes": 566455
+    },
+    {
+      "id": "fondo-naturaleza-8-lago-amanecer",
+      "nombre": "Lago al amanecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-8-lago-amanecer.jpg",
+      "miniatura": "assets/fondos/naturaleza-8-lago-amanecer.jpg",
+      "tamano_bytes": 399831
+    },
+    {
+      "id": "fondo-animales-1-lobo",
+      "nombre": "Lobo aullando a la luna",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-1-lobo.jpg",
+      "miniatura": "assets/fondos/animales-1-lobo.jpg",
+      "tamano_bytes": 582669
+    },
+    {
+      "id": "fondo-espacio-2",
+      "nombre": "Luna llena",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-2.jpg",
+      "miniatura": "assets/fondos/espacio-2.jpg",
+      "tamano_bytes": 577440
+    },
+    {
+      "id": "fondo-oceano-5-luna-llena",
+      "nombre": "Luna llena sobre el océano",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-5-luna-llena.jpg",
+      "miniatura": "assets/fondos/oceano-5-luna-llena.jpg",
+      "tamano_bytes": 458511
+    },
+    {
+      "id": "fondo-minimalista-1",
+      "nombre": "Línea dorada",
+      "categoria": "Minimalista",
+      "tipo": "fondo",
+      "url": "assets/fondos/minimalista-1.jpg",
+      "miniatura": "assets/fondos/minimalista-1.jpg",
+      "tamano_bytes": 204563
+    },
+    {
+      "id": "fondo-ciudad-nocturna-2-mercado-faroles",
+      "nombre": "Mercado nocturno con faroles",
+      "categoria": "Ciudad nocturna",
+      "tipo": "fondo",
+      "url": "assets/fondos/ciudad-nocturna-2-mercado-faroles.jpg",
+      "miniatura": "assets/fondos/ciudad-nocturna-2-mercado-faroles.jpg",
+      "tamano_bytes": 800849
+    },
+    {
+      "id": "fondo-campo-1-molino-atardecer",
+      "nombre": "Molino al atardecer",
+      "categoria": "Campo",
+      "tipo": "fondo",
+      "url": "assets/fondos/campo-1-molino-atardecer.jpg",
+      "miniatura": "assets/fondos/campo-1-molino-atardecer.jpg",
+      "tamano_bytes": 767080
+    },
+    {
+      "id": "fondo-minimalista-2-montana",
+      "nombre": "Montaña de líneas simples",
+      "categoria": "Minimalista",
+      "tipo": "fondo",
+      "url": "assets/fondos/minimalista-2-montana.jpg",
+      "miniatura": "assets/fondos/minimalista-2-montana.jpg",
+      "tamano_bytes": 161317
+    },
+    {
+      "id": "fondo-espacio-1",
+      "nombre": "Nebulosa violeta",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-1.jpg",
+      "miniatura": "assets/fondos/espacio-1.jpg",
+      "tamano_bytes": 539824
+    },
+    {
+      "id": "fondo-navidad-1-nochebuena",
+      "nombre": "Nochebuena con luces",
+      "categoria": "Navidad",
+      "tipo": "fondo",
+      "url": "assets/fondos/navidad-1-nochebuena.jpg",
+      "miniatura": "assets/fondos/navidad-1-nochebuena.jpg",
+      "tamano_bytes": 728053
+    },
+    {
+      "id": "fondo-oceano-1-olas",
+      "nombre": "Olas del océano",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-1-olas.jpg",
+      "miniatura": "assets/fondos/oceano-1-olas.jpg",
+      "tamano_bytes": 709965
+    },
+    {
+      "id": "fondo-neon-2",
+      "nombre": "Ondas neón",
+      "categoria": "Neón",
+      "tipo": "fondo",
+      "url": "assets/fondos/neon-2.jpg",
+      "miniatura": "assets/fondos/neon-2.jpg",
+      "tamano_bytes": 508232
+    },
+    {
+      "id": "fondo-playa-1-palmeras",
+      "nombre": "Palmeras en la playa",
+      "categoria": "Playa",
+      "tipo": "fondo",
+      "url": "assets/fondos/playa-1-palmeras.jpg",
+      "miniatura": "assets/fondos/playa-1-palmeras.jpg",
+      "tamano_bytes": 724223
+    },
+    {
+      "id": "fondo-animales-7-panda-bambu",
+      "nombre": "Panda en el bosque de bambú",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-7-panda-bambu.jpg",
+      "miniatura": "assets/fondos/animales-7-panda-bambu.jpg",
+      "tamano_bytes": 462933
+    },
+    {
+      "id": "fondo-espacio-3-planeta",
+      "nombre": "Planeta con anillos",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-3-planeta.jpg",
+      "miniatura": "assets/fondos/espacio-3-planeta.jpg",
+      "tamano_bytes": 578262
+    },
+    {
+      "id": "fondo-naturaleza-2",
+      "nombre": "Playa dorada",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-2.jpg",
+      "miniatura": "assets/fondos/naturaleza-2.jpg",
+      "tamano_bytes": 846528
+    },
+    {
+      "id": "fondo-mexico-1-pueblo-magico",
+      "nombre": "Pueblo mágico al atardecer",
+      "categoria": "México",
+      "tipo": "fondo",
+      "url": "assets/fondos/mexico-1-pueblo-magico.jpg",
+      "miniatura": "assets/fondos/mexico-1-pueblo-magico.jpg",
+      "tamano_bytes": 919269
+    },
+    {
+      "id": "fondo-invierno-1-pueblo-nevado",
+      "nombre": "Pueblo nevado en Navidad",
+      "categoria": "Invierno",
+      "tipo": "fondo",
+      "url": "assets/fondos/invierno-1-pueblo-nevado.jpg",
+      "miniatura": "assets/fondos/invierno-1-pueblo-nevado.jpg",
+      "tamano_bytes": 684811
+    },
+    {
+      "id": "fondo-neon-3-retrato",
+      "nombre": "Retrato con luces neón",
+      "categoria": "Neón",
+      "tipo": "fondo",
+      "url": "assets/fondos/neon-3-retrato.jpg",
+      "miniatura": "assets/fondos/neon-3-retrato.jpg",
+      "tamano_bytes": 497087
+    },
+    {
+      "id": "fondo-autos-2",
+      "nombre": "Ruta al atardecer",
+      "categoria": "Autos",
+      "tipo": "fondo",
+      "url": "assets/fondos/autos-2.jpg",
+      "miniatura": "assets/fondos/autos-2.jpg",
+      "tamano_bytes": 478542
+    },
+    {
+      "id": "fondo-ciudad-1-skyline",
+      "nombre": "Skyline con luces",
+      "categoria": "Ciudad nocturna",
+      "tipo": "fondo",
+      "url": "assets/fondos/ciudad-1-skyline.jpg",
+      "miniatura": "assets/fondos/ciudad-1-skyline.jpg",
+      "tamano_bytes": 704309
+    },
+    {
+      "id": "fondo-templo-japones",
+      "nombre": "Templo japonés",
+      "categoria": "Japón",
+      "tipo": "fondo",
+      "url": "assets/fondos/templo-japones.jpg",
+      "miniatura": "assets/fondos/templo-japones.jpg",
+      "tamano_bytes": 830949
+    },
+    {
+      "id": "fondo-animales-2-tigre",
+      "nombre": "Tigre en la selva",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-2-tigre.jpg",
+      "miniatura": "assets/fondos/animales-2-tigre.jpg",
+      "tamano_bytes": 697793
+    },
+    {
+      "id": "fondo-oceano-3-tortuga-marina",
+      "nombre": "Tortuga marina",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-3-tortuga-marina.jpg",
+      "miniatura": "assets/fondos/oceano-3-tortuga-marina.jpg",
+      "tamano_bytes": 768769
+    },
+    {
+      "id": "fondo-invierno-2-tren-nocturno",
+      "nombre": "Tren nocturno en la nieve",
+      "categoria": "Invierno",
+      "tipo": "fondo",
+      "url": "assets/fondos/invierno-2-tren-nocturno.jpg",
+      "miniatura": "assets/fondos/invierno-2-tren-nocturno.jpg",
+      "tamano_bytes": 724401
+    },
+    {
+      "id": "fondo-selva-1-tucan",
+      "nombre": "Tucán en la selva",
+      "categoria": "Selva",
+      "tipo": "fondo",
+      "url": "assets/fondos/selva-1-tucan.jpg",
+      "miniatura": "assets/fondos/selva-1-tucan.jpg",
+      "tamano_bytes": 826380
+    },
+    {
+      "id": "fondo-naturaleza-1",
+      "nombre": "Valle al amanecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-1.jpg",
+      "miniatura": "assets/fondos/naturaleza-1.jpg",
+      "tamano_bytes": 648060
+    },
+    {
+      "id": "fondo-volcan-atardecer",
+      "nombre": "Volcán al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/volcan-atardecer.jpg",
+      "miniatura": "assets/fondos/volcan-atardecer.jpg",
+      "tamano_bytes": 520279
+    },
+    {
+      "id": "fondo-espacio-5-via-lactea-desierto",
+      "nombre": "Vía Láctea sobre el desierto",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-5-via-lactea-desierto.jpg",
+      "miniatura": "assets/fondos/espacio-5-via-lactea-desierto.jpg",
+      "tamano_bytes": 647259
+    },
+    {
+      "id": "fondo-animales-6-zorro-nieve",
+      "nombre": "Zorro rojo en la nieve",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-6-zorro-nieve.jpg",
+      "miniatura": "assets/fondos/animales-6-zorro-nieve.jpg",
+      "tamano_bytes": 718453
+    },
+    {
+      "id": "mov-amanecer-playa",
+      "nombre": "Amanecer en la playa",
+      "categoria": "Playa",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/amanecer-playa.mp4",
+      "miniatura": "assets/movimiento/amanecer-playa.jpg",
+      "tamano_bytes": 7865963,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-aurora",
+      "nombre": "Aurora boreal",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/aurora.mp4",
+      "miniatura": null,
+      "tamano_bytes": 3057806,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-brasas",
+      "nombre": "Brasas",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/brasas.mp4",
+      "miniatura": null,
+      "tamano_bytes": 6025355,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-burbujas-flotando",
+      "nombre": "Burbujas flotando",
+      "categoria": "Fantasía",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/burbujas-flotando.mp4",
+      "miniatura": null,
+      "tamano_bytes": 4171885,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-cascada",
+      "nombre": "Cascada",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/cascada.mp4",
+      "miniatura": null,
+      "tamano_bytes": 13416878,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-delfines-atardecer",
+      "nombre": "Delfines saltando al atardecer",
+      "categoria": "Océano",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/delfines-atardecer.mp4",
+      "miniatura": "assets/movimiento/delfines-atardecer.jpg",
+      "tamano_bytes": 10729217,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-estrellas-fugaces",
+      "nombre": "Estrellas fugaces sobre montañas",
+      "categoria": "Espacio",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/estrellas-fugaces.mp4",
+      "miniatura": null,
+      "tamano_bytes": 3622047,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-faro-tormenta",
+      "nombre": "Faro en la tormenta",
+      "categoria": "Océano",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/faro-tormenta.mp4",
+      "miniatura": "assets/movimiento/faro-tormenta.jpg",
+      "tamano_bytes": 7265972,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-flores-floreciendo",
+      "nombre": "Flores floreciendo",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/flores-floreciendo.mp4",
+      "miniatura": null,
+      "tamano_bytes": 3704003,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-fuegos-artificiales",
+      "nombre": "Fuegos artificiales",
+      "categoria": "Fiesta",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/fuegos-artificiales.mp4",
+      "miniatura": null,
+      "tamano_bytes": 14745000,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-globos-aerostaticos",
+      "nombre": "Globos aerostáticos al amanecer",
+      "categoria": "Aventura",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/globos-aerostaticos.mp4",
+      "miniatura": "assets/movimiento/globos-aerostaticos.jpg",
+      "tamano_bytes": 3544079,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-hojas-otono",
+      "nombre": "Hojas de otoño",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/hojas-otono.mp4",
+      "miniatura": null,
+      "tamano_bytes": 5399651,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-lluvia-neon",
+      "nombre": "Lluvia neón",
+      "categoria": "Neón",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/lluvia-neon.mp4",
+      "miniatura": null,
+      "tamano_bytes": 12483003,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-lluvia-lago-atardecer",
+      "nombre": "Lluvia sobre el lago al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/lluvia-lago-atardecer.mp4",
+      "miniatura": "assets/movimiento/lluvia-lago-atardecer.jpg",
+      "tamano_bytes": 14109145,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-luces-navidad",
+      "nombre": "Luces de Navidad",
+      "categoria": "Navidad",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/luces-navidad.mp4",
+      "miniatura": "assets/movimiento/luces-navidad.jpg",
+      "tamano_bytes": 10392586,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-luciernagas",
+      "nombre": "Luciérnagas en el bosque",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/luciernagas.mp4",
+      "miniatura": null,
+      "tamano_bytes": 5097920,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-mariposas-jardin",
+      "nombre": "Mariposas en el jardín",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/mariposas-jardin.mp4",
+      "miniatura": null,
+      "tamano_bytes": 5901326,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-nebulosa",
+      "nombre": "Nebulosa",
+      "categoria": "Espacio",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/nebulosa.mp4",
+      "miniatura": null,
+      "tamano_bytes": 4151574,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-niebla-montanas-amanecer",
+      "nombre": "Niebla dorada sobre montañas al amanecer",
+      "categoria": "Montañas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/niebla-montanas-amanecer.mp4",
+      "miniatura": "assets/movimiento/niebla-montanas-amanecer.jpg",
+      "tamano_bytes": 2179861,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-nieve-pinos",
+      "nombre": "Nieve entre pinos",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/nieve-pinos.mp4",
+      "miniatura": null,
+      "tamano_bytes": 9265476,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-olas-mar",
+      "nombre": "Olas del mar",
+      "categoria": "Océano",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/olas-mar.mp4",
+      "miniatura": null,
+      "tamano_bytes": 12794764,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-ondas-energia",
+      "nombre": "Ondas de energía",
+      "categoria": "Neón",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/ondas-energia.mp4",
+      "miniatura": null,
+      "tamano_bytes": 8057136,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-peces-koi",
+      "nombre": "Peces koi",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/peces-koi.mp4",
+      "miniatura": null,
+      "tamano_bytes": 7831697,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-nieve-pueblo-navideno",
+      "nombre": "Pueblo navideño con nieve",
+      "categoria": "Invierno",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/nieve-pueblo-navideno.mp4",
+      "miniatura": "assets/movimiento/nieve-pueblo-navideno.jpg",
+      "tamano_bytes": 8639024,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-petalos-cerezo",
+      "nombre": "Pétalos de cerezo",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/petalos-cerezo.mp4",
+      "miniatura": null,
+      "tamano_bytes": 12248330,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-rio-cristalino",
+      "nombre": "Río cristalino fluyendo",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/rio-cristalino.mp4",
+      "miniatura": "assets/movimiento/rio-cristalino.jpg",
+      "tamano_bytes": 10206935,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-tormenta-electrica",
+      "nombre": "Tormenta eléctrica sobre la ciudad",
+      "categoria": "Ciudad nocturna",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/tormenta-electrica.mp4",
+      "miniatura": null,
+      "tamano_bytes": 6185644,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "tono-alarma-3-amanecer",
+      "nombre": "Amanecer",
+      "categoria": "Alarma",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/alarma-3-amanecer.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-relajante-1-amanecer",
+      "nombre": "Amanecer",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-1-amanecer.mp3",
+      "miniatura": null,
+      "tamano_bytes": 439737,
+      "duracion_seg": 27.4
+    },
+    {
+      "id": "tono-naturaleza-5-amanecer-en-el-campo",
+      "nombre": "Amanecer en el campo",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-5-amanecer-en-el-campo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 308079,
+      "duracion_seg": 19.2
+    },
+    {
+      "id": "tono-relajante-4-atardecer",
+      "nombre": "Atardecer",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-4-atardecer.mp3",
+      "miniatura": null,
+      "tamano_bytes": 466486,
+      "duracion_seg": 29.1
+    },
+    {
+      "id": "tono-relajante-7-atardecer-lago",
+      "nombre": "Atardecer en el lago",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-7-atardecer-lago.mp3",
+      "miniatura": null,
+      "tamano_bytes": 350293,
+      "duracion_seg": 21.8
+    },
+    {
+      "id": "tono-electronica-3-aurora",
+      "nombre": "Aurora",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-3-aurora.mp3",
+      "miniatura": null,
+      "tamano_bytes": 332321,
+      "duracion_seg": 20.7
+    },
+    {
+      "id": "tono-electronica-15-aurora-de-cristal",
+      "nombre": "Aurora de cristal",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-15-aurora-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-electronica-10-aurora-polar",
+      "nombre": "Aurora polar",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-10-aurora-polar.mp3",
+      "miniatura": null,
+      "tamano_bytes": 275479,
+      "duracion_seg": 17.1
+    },
+    {
+      "id": "tono-divertido-10-baile-de-las-luciernagas",
+      "nombre": "Baile de las luciérnagas",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-10-baile-de-las-luciernagas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
+    },
+    {
+      "id": "tono-divertido-7-baile-del-robot",
+      "nombre": "Baile del robot",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-7-baile-del-robot.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-divertido-2-bailecito",
+      "nombre": "Bailecito",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-2-bailecito.mp3",
+      "miniatura": null,
+      "tamano_bytes": 292197,
+      "duracion_seg": 18.2
+    },
+    {
+      "id": "tono-naturaleza-1-bosque",
+      "nombre": "Bosque",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-1-bosque.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
+    },
+    {
+      "id": "tono-relajante-3-brisa",
+      "nombre": "Brisa",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-3-brisa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 427616,
+      "duracion_seg": 26.7
+    },
+    {
+      "id": "tono-relajante-6-brisa-nocturna",
+      "nombre": "Brisa nocturna",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-6-brisa-nocturna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-divertido-1-burbujas",
+      "nombre": "Burbujas",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-1-burbujas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 275479,
+      "duracion_seg": 17.1
+    },
+    {
+      "id": "tono-alarma-2-campanadas",
+      "nombre": "Campanadas",
+      "categoria": "Alarma",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/alarma-2-campanadas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 257088,
+      "duracion_seg": 16.0
+    },
+    {
+      "id": "tono-divertido-5-carnaval",
+      "nombre": "Carnaval",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-5-carnaval.mp3",
+      "miniatura": null,
+      "tamano_bytes": 310587,
+      "duracion_seg": 19.4
+    },
+    {
+      "id": "tono-naturaleza-3-cascada",
+      "nombre": "Cascada",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-3-cascada.mp3",
+      "miniatura": null,
+      "tamano_bytes": 401284,
+      "duracion_seg": 25.0
+    },
+    {
+      "id": "tono-electronica-2-circuito",
+      "nombre": "Circuito",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-2-circuito.mp3",
+      "miniatura": null,
+      "tamano_bytes": 289271,
+      "duracion_seg": 18.0
+    },
+    {
+      "id": "tono-electronica-5-cometa",
+      "nombre": "Cometa",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-5-cometa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 332321,
+      "duracion_seg": 20.7
+    },
+    {
+      "id": "tono-electronica-13-constelacion",
+      "nombre": "Constelación",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-13-constelacion.mp3",
+      "miniatura": null,
+      "tamano_bytes": 244968,
+      "duracion_seg": 15.2
+    },
+    {
+      "id": "tono-clasico-3-danza-hojas",
+      "nombre": "Danza de las hojas",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-3-danza-hojas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 292197,
+      "duracion_seg": 18.2
+    },
+    {
+      "id": "tono-relajante-8-danza-de-las-nubes",
+      "nombre": "Danza de las nubes",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-8-danza-de-las-nubes.mp3",
+      "miniatura": null,
+      "tamano_bytes": 308079,
+      "duracion_seg": 19.2
+    },
+    {
+      "id": "tono-divertido-8-danza-colibri",
+      "nombre": "Danza del colibrí",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-8-danza-colibri.mp3",
+      "miniatura": null,
+      "tamano_bytes": 233683,
+      "duracion_seg": 14.5
+    },
+    {
+      "id": "tono-alarma-1-despertador",
+      "nombre": "Despertador",
+      "categoria": "Alarma",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/alarma-1-despertador.mp3",
+      "miniatura": null,
+      "tamano_bytes": 241206,
+      "duracion_seg": 15.0
+    },
+    {
+      "id": "tono-alarma-4-despertar-alegre",
+      "nombre": "Despertar alegre",
+      "categoria": "Alarma",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/alarma-4-despertar-alegre.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-electronica-9-eclipse",
+      "nombre": "Eclipse",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-9-eclipse.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-electronica-7-estrella-fugaz",
+      "nombre": "Estrella fugaz",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-7-estrella-fugaz.mp3",
+      "miniatura": null,
+      "tamano_bytes": 292197,
+      "duracion_seg": 18.2
+    },
+    {
+      "id": "tono-relajante-9-lago-en-calma",
+      "nombre": "Lago en calma",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-9-lago-en-calma.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-naturaleza-4-lluvia-bosque",
+      "nombre": "Lluvia en el bosque",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-4-lluvia-bosque.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-relajante-2-lluvia-suave",
+      "nombre": "Lluvia suave",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-2-lluvia-suave.mp3",
+      "miniatura": null,
+      "tamano_bytes": 405464,
+      "duracion_seg": 25.3
+    },
+    {
+      "id": "tono-relajante-5-luna",
+      "nombre": "Luna",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-5-luna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 427616,
+      "duracion_seg": 26.7
+    },
+    {
+      "id": "tono-divertido-9-marcha-de-los-pinguinos",
+      "nombre": "Marcha de los pingüinos",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-9-marcha-de-los-pinguinos.mp3",
+      "miniatura": null,
+      "tamano_bytes": 378297,
+      "duracion_seg": 23.6
+    },
+    {
+      "id": "tono-clasico-1-minueto-original",
+      "nombre": "Minueto Original",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-1-minueto-original.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
+    },
+    {
+      "id": "tono-electronica-17-neon-nocturno",
+      "nombre": "Neón nocturno",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-17-neon-nocturno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 336501,
+      "duracion_seg": 21.0
+    },
+    {
+      "id": "tono-naturaleza-2-oceano",
+      "nombre": "Océano",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-2-oceano.mp3",
+      "miniatura": null,
+      "tamano_bytes": 454365,
+      "duracion_seg": 28.3
+    },
+    {
+      "id": "tono-divertido-3-payasito",
+      "nombre": "Payasito",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-3-payasito.mp3",
+      "miniatura": null,
+      "tamano_bytes": 257088,
+      "duracion_seg": 16.0
+    },
+    {
+      "id": "tono-electronica-16-pulso-de-medianoche",
+      "nombre": "Pulso de medianoche",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-16-pulso-de-medianoche.mp3",
+      "miniatura": null,
+      "tamano_bytes": 310587,
+      "duracion_seg": 19.4
+    },
+    {
+      "id": "tono-electronica-12-pulso-neon",
+      "nombre": "Pulso de neón",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-12-pulso-neon.mp3",
+      "miniatura": null,
+      "tamano_bytes": 248729,
+      "duracion_seg": 15.5
+    },
+    {
+      "id": "tono-electronica-18-pulso-estelar",
+      "nombre": "Pulso estelar",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-18-pulso-estelar.mp3",
+      "miniatura": null,
+      "tamano_bytes": 344024,
+      "duracion_seg": 21.4
+    },
+    {
+      "id": "tono-electronica-14-pulso-galactico",
+      "nombre": "Pulso galáctico",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-14-pulso-galactico.mp3",
+      "miniatura": null,
+      "tamano_bytes": 241206,
+      "duracion_seg": 15.0
+    },
+    {
+      "id": "tono-electronica-1-pulso-neon",
+      "nombre": "Pulso Neón",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-1-pulso-neon.mp3",
+      "miniatura": null,
+      "tamano_bytes": 300974,
+      "duracion_seg": 18.8
+    },
+    {
+      "id": "tono-electronica-8-pulso-solar",
+      "nombre": "Pulso solar",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-8-pulso-solar.mp3",
+      "miniatura": null,
+      "tamano_bytes": 300974,
+      "duracion_seg": 18.8
+    },
+    {
+      "id": "tono-divertido-6-ritmo-tropical",
+      "nombre": "Ritmo tropical",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-6-ritmo-tropical.mp3",
+      "miniatura": null,
+      "tamano_bytes": 344024,
+      "duracion_seg": 21.4
+    },
+    {
+      "id": "tono-naturaleza-6-rio-sereno",
+      "nombre": "Río sereno",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-6-rio-sereno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 280494,
+      "duracion_seg": 17.5
+    },
+    {
+      "id": "tono-divertido-4-saltarin",
+      "nombre": "Saltarín",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-4-saltarin.mp3",
+      "miniatura": null,
+      "tamano_bytes": 307244,
+      "duracion_seg": 19.1
+    },
+    {
+      "id": "tono-naturaleza-7-selva-amanecer",
+      "nombre": "Selva al amanecer",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-7-selva-amanecer.mp3",
+      "miniatura": null,
+      "tamano_bytes": 346532,
+      "duracion_seg": 21.6
+    },
+    {
+      "id": "tono-clasico-4-serenata-cristal",
+      "nombre": "Serenata de cristal",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-4-serenata-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 366594,
+      "duracion_seg": 22.9
+    },
+    {
+      "id": "tono-clasico-7-sonata-amanecer",
+      "nombre": "Sonata del amanecer",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-7-sonata-amanecer.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
+    },
+    {
+      "id": "tono-electronica-6-supernova",
+      "nombre": "Supernova",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-6-supernova.mp3",
+      "miniatura": null,
+      "tamano_bytes": 300974,
+      "duracion_seg": 18.8
+    },
+    {
+      "id": "tono-clasico-5-vals-estrellas",
+      "nombre": "Vals de estrellas",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-5-vals-estrellas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 308079,
+      "duracion_seg": 19.2
+    },
+    {
+      "id": "tono-clasico-8-vals-de-invierno",
+      "nombre": "Vals de invierno",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-8-vals-de-invierno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 247893,
+      "duracion_seg": 15.4
+    },
+    {
+      "id": "tono-clasico-2-vals-de-juguete",
+      "nombre": "Vals de juguete",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-2-vals-de-juguete.mp3",
+      "miniatura": null,
+      "tamano_bytes": 361160,
+      "duracion_seg": 22.5
+    },
+    {
+      "id": "tono-clasico-6-vals-de-la-aurora",
+      "nombre": "Vals de la aurora",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-6-vals-de-la-aurora.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-clasico-11-vals-de-la-luna",
+      "nombre": "Vals de la luna",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-11-vals-de-la-luna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 336919,
+      "duracion_seg": 21.0
+    },
+    {
+      "id": "tono-clasico-9-vals-de-las-luciernagas",
+      "nombre": "Vals de las luciérnagas",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-9-vals-de-las-luciernagas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 241206,
+      "duracion_seg": 15.0
+    },
+    {
+      "id": "tono-clasico-12-vals-de-las-mariposas",
+      "nombre": "Vals de las mariposas",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-12-vals-de-las-mariposas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 336919,
+      "duracion_seg": 21.0
+    },
+    {
+      "id": "tono-clasico-10-vals-de-medianoche",
+      "nombre": "Vals de medianoche",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-10-vals-de-medianoche.mp3",
+      "miniatura": null,
+      "tamano_bytes": 289271,
+      "duracion_seg": 18.0
+    },
+    {
+      "id": "tono-electronica-11-vuelo-nocturno",
+      "nombre": "Vuelo nocturno",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-11-vuelo-nocturno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 257088,
+      "duracion_seg": 16.0
+    },
+    {
+      "id": "tono-electronica-4-orbita",
+      "nombre": "Órbita",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-4-orbita.mp3",
+      "miniatura": null,
+      "tamano_bytes": 310587,
+      "duracion_seg": 19.4
+    },
+    {
+      "id": "notif-notificaciones-36-aleteo-de-mariposa",
+      "nombre": "Aleteo de mariposa",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-36-aleteo-de-mariposa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-31-arco-de-luz",
+      "nombre": "Arco de luz",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-31-arco-de-luz.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-18-arcoiris",
+      "nombre": "Arcoíris",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-18-arcoiris.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-20-arpa-magica",
+      "nombre": "Arpa mágica",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-20-arpa-magica.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-39-aurora-brillante",
+      "nombre": "Aurora brillante",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-39-aurora-brillante.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-28-brillo-de-estrella",
+      "nombre": "Brillo de estrella",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-28-brillo-de-estrella.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-35-brillo-de-luna",
+      "nombre": "Brillo de luna",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-35-brillo-de-luna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-32-brisita-marina",
+      "nombre": "Brisita marina",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-32-brisita-marina.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-4-burbuja",
+      "nombre": "Burbuja",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-4-burbuja.mp3",
+      "miniatura": null,
+      "tamano_bytes": 41004,
+      "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-21-campana-cristal",
+      "nombre": "Campana de cristal",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-21-campana-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-24-campana-plata",
+      "nombre": "Campana de plata",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-24-campana-plata.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-9-campana-viento",
+      "nombre": "Campana de viento",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-9-campana-viento.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-41-campana-dorada",
+      "nombre": "Campana dorada",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-41-campana-dorada.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-27-campana-navidena",
+      "nombre": "Campana navideña",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-27-campana-navidena.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-3-campanita",
+      "nombre": "Campanita",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-3-campanita.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-17-cascabel",
+      "nombre": "Cascabel",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-17-cascabel.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-33-cascada-de-notas",
+      "nombre": "Cascada de notas",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-33-cascada-de-notas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-6-chispa",
+      "nombre": "Chispa",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-6-chispa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 33062,
+      "duracion_seg": 2.0
+    },
+    {
+      "id": "notif-notificaciones-37-chispa-de-alegria",
+      "nombre": "Chispa de alegría",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-37-chispa-de-alegria.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-23-colibri",
+      "nombre": "Colibrí",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-23-colibri.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-30-copo-brillante",
+      "nombre": "Copo brillante",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-30-copo-brillante.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-25-copos-nieve",
+      "nombre": "Copos de nieve",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-25-copos-nieve.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-12-destello",
+      "nombre": "Destello",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-12-destello.mp3",
+      "miniatura": null,
+      "tamano_bytes": 41004,
+      "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-1-ding",
+      "nombre": "Ding",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-1-ding.mp3",
+      "miniatura": null,
+      "tamano_bytes": 41004,
+      "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-8-eco",
+      "nombre": "Eco",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-8-eco.mp3",
+      "miniatura": null,
+      "tamano_bytes": 41004,
+      "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-16-estrellita",
+      "nombre": "Estrellita",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-16-estrellita.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-5-gota",
+      "nombre": "Gota de agua",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-5-gota.mp3",
+      "miniatura": null,
+      "tamano_bytes": 41004,
+      "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-22-gota-rocio",
+      "nombre": "Gota de rocío",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-22-gota-rocio.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-26-luces-colores",
+      "nombre": "Luces de colores",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-26-luces-colores.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-38-nota-de-cristal",
+      "nombre": "Nota de cristal",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-38-nota-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-40-nota-de-luna",
+      "nombre": "Nota de luna",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-40-nota-de-luna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-14-nota-magica",
+      "nombre": "Nota mágica",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-14-nota-magica.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-19-pajarito",
+      "nombre": "Pajarito",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-19-pajarito.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-10-plip",
+      "nombre": "Plip",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-10-plip.mp3",
+      "miniatura": null,
+      "tamano_bytes": 33062,
+      "duracion_seg": 2.0
+    },
+    {
+      "id": "notif-notificaciones-2-pop",
+      "nombre": "Pop",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-2-pop.mp3",
+      "miniatura": null,
+      "tamano_bytes": 33062,
+      "duracion_seg": 2.0
+    },
+    {
+      "id": "notif-notificaciones-43-rayo-de-sol",
+      "nombre": "Rayo de sol",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-43-rayo-de-sol.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-15-relojito",
+      "nombre": "Relojito",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-15-relojito.mp3",
+      "miniatura": null,
+      "tamano_bytes": 41004,
+      "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-13-silbido",
+      "nombre": "Silbido",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-13-silbido.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-42-susurro-de-estrella",
+      "nombre": "Susurro de estrella",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-42-susurro-de-estrella.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-34-susurro-de-hojas",
+      "nombre": "Susurro de hojas",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-34-susurro-de-hojas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-44-susurro-del-viento",
+      "nombre": "Susurro del viento",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-44-susurro-del-viento.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-11-tintineo",
+      "nombre": "Tintineo",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-11-tintineo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-29-trineo-magico",
+      "nombre": "Trineo mágico",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-29-trineo-magico.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-7-trino",
+      "nombre": "Trino",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-7-trino.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    }
+  ]
+}
