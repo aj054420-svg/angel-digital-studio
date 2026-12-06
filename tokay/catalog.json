@@ -4,7 +4,7 @@
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
     "fondos": 64,
-    "movimiento": 27,
+    "movimiento": 31,
     "tonos_llamada": 60,
     "notificaciones": 44
   },
@@ -686,6 +686,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-gatito-mariposa",
+      "nombre": "Gatito y la mariposa",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gatito-mariposa.mp4",
+      "miniatura": "assets/movimiento/gatito-mariposa.jpg",
+      "tamano_bytes": 10251109,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-globos-aerostaticos",
       "nombre": "Globos aerostáticos al amanecer",
       "categoria": "Aventura",
@@ -753,6 +763,16 @@
       "url": "assets/movimiento/mariposas-jardin.mp4",
       "miniatura": null,
       "tamano_bytes": 5901326,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-monstruo-burbujas",
+      "nombre": "Monstruo entre burbujas",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/monstruo-burbujas.mp4",
+      "miniatura": "assets/movimiento/monstruo-burbujas.jpg",
+      "tamano_bytes": 5980554,
       "duracion_seg": 10.0
     },
     {
@@ -836,6 +856,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-robotito-bailando",
+      "nombre": "Robotito bailando",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/robotito-bailando.mp4",
+      "miniatura": "assets/movimiento/robotito-bailando.jpg",
+      "tamano_bytes": 9045782,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-rio-cristalino",
       "nombre": "Río cristalino fluyendo",
       "categoria": "Naturaleza",
@@ -843,6 +873,16 @@
       "url": "assets/movimiento/rio-cristalino.mp4",
       "miniatura": "assets/movimiento/rio-cristalino.jpg",
       "tamano_bytes": 10206935,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-superheroe-nubes",
+      "nombre": "Superhéroe volando entre nubes",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/superheroe-nubes.mp4",
+      "miniatura": "assets/movimiento/superheroe-nubes.jpg",
+      "tamano_bytes": 5469901,
       "duracion_seg": 10.0
     },
     {
