@@ -4,7 +4,7 @@
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
     "fondos": 64,
-    "movimiento": 31,
+    "movimiento": 35,
     "tonos_llamada": 60,
     "notificaciones": 44
   },
@@ -686,6 +686,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-gata-elegante-humo",
+      "nombre": "Gata elegante entre humo",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gata-elegante-humo.mp4",
+      "miniatura": "assets/movimiento/gata-elegante-humo.jpg",
+      "tamano_bytes": 2779000,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-gatito-mariposa",
       "nombre": "Gatito y la mariposa",
       "categoria": "Caricaturas",
@@ -693,6 +703,36 @@
       "url": "assets/movimiento/gatito-mariposa.mp4",
       "miniatura": "assets/movimiento/gatito-mariposa.jpg",
       "tamano_bytes": 10251109,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-gato-cool-humo",
+      "nombre": "Gato cool entre humo",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gato-cool-humo.mp4",
+      "miniatura": "assets/movimiento/gato-cool-humo.jpg",
+      "tamano_bytes": 4214721,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-gato-neon-noche",
+      "nombre": "Gato neón en la noche",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gato-neon-noche.mp4",
+      "miniatura": "assets/movimiento/gato-neon-noche.jpg",
+      "tamano_bytes": 6727434,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-gato-urbano-noche",
+      "nombre": "Gato urbano en la noche",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gato-urbano-noche.mp4",
+      "miniatura": "assets/movimiento/gato-urbano-noche.jpg",
+      "tamano_bytes": 4524543,
       "duracion_seg": 10.0
     },
     {
