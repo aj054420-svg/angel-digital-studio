@@ -4,7 +4,7 @@
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
     "fondos": 64,
-    "movimiento": 35,
+    "movimiento": 39,
     "tonos_llamada": 60,
     "notificaciones": 44
   },
@@ -616,6 +616,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-bulldog-gangster",
+      "nombre": "Bulldog gangster",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/bulldog-gangster.mp4",
+      "miniatura": "assets/movimiento/bulldog-gangster.jpg",
+      "tamano_bytes": 2252005,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-burbujas-flotando",
       "nombre": "Burbujas flotando",
       "categoria": "Fantasía",
@@ -756,6 +766,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-hombre-elegante-humo",
+      "nombre": "Hombre elegante entre humo",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/hombre-elegante-humo.mp4",
+      "miniatura": "assets/movimiento/hombre-elegante-humo.jpg",
+      "tamano_bytes": 3020466,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-lluvia-neon",
       "nombre": "Lluvia neón",
       "categoria": "Neón",
@@ -813,6 +833,16 @@
       "url": "assets/movimiento/monstruo-burbujas.mp4",
       "miniatura": "assets/movimiento/monstruo-burbujas.jpg",
       "tamano_bytes": 5980554,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-mujer-elegante-neon",
+      "nombre": "Mujer elegante neón",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/mujer-elegante-neon.mp4",
+      "miniatura": "assets/movimiento/mujer-elegante-neon.jpg",
+      "tamano_bytes": 3370103,
       "duracion_seg": 10.0
     },
     {
@@ -893,6 +923,16 @@
       "url": "assets/movimiento/petalos-cerezo.mp4",
       "miniatura": null,
       "tamano_bytes": 12248330,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-robot-gangster-humo",
+      "nombre": "Robot gangster entre humo",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/robot-gangster-humo.mp4",
+      "miniatura": "assets/movimiento/robot-gangster-humo.jpg",
+      "tamano_bytes": 6051935,
       "duracion_seg": 10.0
     },
     {
