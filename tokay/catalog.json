@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
-    "fondos": 64,
-    "movimiento": 39,
-    "tonos_llamada": 60,
-    "notificaciones": 44
+    "fondos": 70,
+    "movimiento": 42,
+    "tonos_llamada": 66,
+    "notificaciones": 50
   },
   "items": [
     {
@@ -64,6 +64,15 @@
       "tamano_bytes": 635091
     },
     {
+      "id": "fondo-fantasia-4-bosque-luciernagas",
+      "nombre": "Bosque encantado con luciérnagas",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-4-bosque-luciernagas.jpg",
+      "miniatura": "assets/fondos/fantasia-4-bosque-luciernagas.jpg",
+      "tamano_bytes": 726462
+    },
+    {
       "id": "fondo-naturaleza-5-bosque-nevado",
       "nombre": "Bosque nevado al amanecer",
       "categoria": "Naturaleza",
@@ -116,6 +125,15 @@
       "url": "assets/fondos/ciudad-nocturna-1-callejon-neon.jpg",
       "miniatura": "assets/fondos/ciudad-nocturna-1-callejon-neon.jpg",
       "tamano_bytes": 748445
+    },
+    {
+      "id": "fondo-naturaleza-12-otono-rojo",
+      "nombre": "Camino de otoño entre árboles rojos",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-12-otono-rojo.jpg",
+      "miniatura": "assets/fondos/naturaleza-12-otono-rojo.jpg",
+      "tamano_bytes": 1141896
     },
     {
       "id": "fondo-naturaleza-6-girasoles",
@@ -244,6 +262,15 @@
       "tamano_bytes": 527739
     },
     {
+      "id": "fondo-animales-8-elefante-atardecer",
+      "nombre": "Elefante africano al atardecer",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-8-elefante-atardecer.jpg",
+      "miniatura": "assets/fondos/animales-8-elefante-atardecer.jpg",
+      "tamano_bytes": 507526
+    },
+    {
       "id": "fondo-deportes-1-estadio",
       "nombre": "Estadio de fútbol de noche",
       "categoria": "Deportes",
@@ -260,6 +287,15 @@
       "url": "assets/fondos/oceano-2-faro-atardecer.jpg",
       "miniatura": "assets/fondos/oceano-2-faro-atardecer.jpg",
       "tamano_bytes": 550500
+    },
+    {
+      "id": "fondo-espacio-6-gato-astronauta",
+      "nombre": "Gato astronauta entre estrellas",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-6-gato-astronauta.jpg",
+      "miniatura": "assets/fondos/espacio-6-gato-astronauta.jpg",
+      "tamano_bytes": 612756
     },
     {
       "id": "fondo-animales-5-gato-negro",
@@ -314,6 +350,15 @@
       "url": "assets/fondos/flores-1-jardin.jpg",
       "miniatura": "assets/fondos/flores-1-jardin.jpg",
       "tamano_bytes": 566455
+    },
+    {
+      "id": "fondo-animales-10-jirafa-sabana",
+      "nombre": "Jirafa en la sabana al atardecer",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-10-jirafa-sabana.jpg",
+      "miniatura": "assets/fondos/animales-10-jirafa-sabana.jpg",
+      "tamano_bytes": 749568
     },
     {
       "id": "fondo-naturaleza-8-lago-amanecer",
@@ -440,6 +485,15 @@
       "url": "assets/fondos/animales-7-panda-bambu.jpg",
       "miniatura": "assets/fondos/animales-7-panda-bambu.jpg",
       "tamano_bytes": 462933
+    },
+    {
+      "id": "fondo-animales-9-perrito-playa",
+      "nombre": "Perrito con lentes de sol en la playa",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-9-perrito-playa.jpg",
+      "miniatura": "assets/fondos/animales-9-perrito-playa.jpg",
+      "tamano_bytes": 616124
     },
     {
       "id": "fondo-espacio-3-planeta",
@@ -584,6 +638,16 @@
       "url": "assets/fondos/animales-6-zorro-nieve.jpg",
       "miniatura": "assets/fondos/animales-6-zorro-nieve.jpg",
       "tamano_bytes": 718453
+    },
+    {
+      "id": "mov-abejas-lavanda",
+      "nombre": "Abejas volando entre lavanda al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/abejas-lavanda.mp4",
+      "miniatura": "assets/movimiento/abejas-lavanda.jpg",
+      "tamano_bytes": 8027014,
+      "duracion_seg": 10.0
     },
     {
       "id": "mov-amanecer-playa",
@@ -776,6 +840,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-lluvia-ventana-atardecer",
+      "nombre": "Lluvia en la ventana al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/lluvia-ventana-atardecer.mp4",
+      "miniatura": "assets/movimiento/lluvia-ventana-atardecer.jpg",
+      "tamano_bytes": 7584871,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-lluvia-neon",
       "nombre": "Lluvia neón",
       "categoria": "Neón",
@@ -823,6 +897,16 @@
       "url": "assets/movimiento/mariposas-jardin.mp4",
       "miniatura": null,
       "tamano_bytes": 5901326,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-mariposas-monarca",
+      "nombre": "Mariposas monarca entre flores al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/mariposas-monarca.mp4",
+      "miniatura": "assets/movimiento/mariposas-monarca.jpg",
+      "tamano_bytes": 3842391,
       "duracion_seg": 10.0
     },
     {
@@ -1066,6 +1150,16 @@
       "duracion_seg": 24.0
     },
     {
+      "id": "tono-divertido-11-baile-del-cangrejo",
+      "nombre": "Baile del cangrejo",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-11-baile-del-cangrejo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
       "id": "tono-divertido-7-baile-del-robot",
       "nombre": "Baile del robot",
       "categoria": "Divertido",
@@ -1104,6 +1198,16 @@
       "miniatura": null,
       "tamano_bytes": 427616,
       "duracion_seg": 26.7
+    },
+    {
+      "id": "tono-relajante-11-brisa-de-estrellas",
+      "nombre": "Brisa de estrellas",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-11-brisa-de-estrellas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
     },
     {
       "id": "tono-relajante-6-brisa-nocturna",
@@ -1246,6 +1350,16 @@
       "duracion_seg": 20.0
     },
     {
+      "id": "tono-electronica-19-ecos-de-neon",
+      "nombre": "Ecos de neón",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-19-ecos-de-neon.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
       "id": "tono-electronica-7-estrella-fugaz",
       "nombre": "Estrella fugaz",
       "categoria": "Electrónica",
@@ -1254,6 +1368,16 @@
       "miniatura": null,
       "tamano_bytes": 292197,
       "duracion_seg": 18.2
+    },
+    {
+      "id": "tono-electronica-20-horizonte-electrico",
+      "nombre": "Horizonte eléctrico",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-20-horizonte-electrico.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
     },
     {
       "id": "tono-relajante-9-lago-en-calma",
@@ -1324,6 +1448,16 @@
       "miniatura": null,
       "tamano_bytes": 336501,
       "duracion_seg": 21.0
+    },
+    {
+      "id": "tono-relajante-10-noche-serena",
+      "nombre": "Noche serena",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-10-noche-serena.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
     },
     {
       "id": "tono-naturaleza-2-oceano",
@@ -1526,6 +1660,16 @@
       "duracion_seg": 21.0
     },
     {
+      "id": "tono-clasico-13-vals-de-las-flores",
+      "nombre": "Vals de las flores",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-13-vals-de-las-flores.mp3",
+      "miniatura": null,
+      "tamano_bytes": 350293,
+      "duracion_seg": 21.8
+    },
+    {
       "id": "tono-clasico-9-vals-de-las-luciernagas",
       "nombre": "Vals de las luciérnagas",
       "categoria": "Clásico",
@@ -1646,6 +1790,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-50-brisa-de-la-manana",
+      "nombre": "Brisa de la mañana",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-50-brisa-de-la-manana.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
       "id": "notif-notificaciones-32-brisita-marina",
       "nombre": "Brisita marina",
       "categoria": "Notificaciones",
@@ -1726,6 +1880,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-46-canto-del-grillo",
+      "nombre": "Canto del grillo",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-46-canto-del-grillo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
       "id": "notif-notificaciones-17-cascabel",
       "nombre": "Cascabel",
       "categoria": "Notificaciones",
@@ -1741,6 +1905,16 @@
       "categoria": "Notificaciones",
       "tipo": "notificacion",
       "url": "assets/tonos/notificaciones-33-cascada-de-notas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-45-centella",
+      "nombre": "Centella",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-45-centella.mp3",
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
@@ -1876,6 +2050,16 @@
       "duracion_seg": 3.5
     },
     {
+      "id": "notif-notificaciones-48-nota-de-jade",
+      "nombre": "Nota de jade",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-48-nota-de-jade.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
       "id": "notif-notificaciones-40-nota-de-luna",
       "nombre": "Nota de luna",
       "categoria": "Notificaciones",
@@ -1976,6 +2160,16 @@
       "duracion_seg": 3.5
     },
     {
+      "id": "notif-notificaciones-47-susurro-de-lluvia",
+      "nombre": "Susurro de lluvia",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-47-susurro-de-lluvia.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
       "id": "notif-notificaciones-44-susurro-del-viento",
       "nombre": "Susurro del viento",
       "categoria": "Notificaciones",
@@ -2011,6 +2205,16 @@
       "categoria": "Notificaciones",
       "tipo": "notificacion",
       "url": "assets/tonos/notificaciones-7-trino.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-49-trino-del-amanecer",
+      "nombre": "Trino del amanecer",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-49-trino-del-amanecer.mp3",
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
