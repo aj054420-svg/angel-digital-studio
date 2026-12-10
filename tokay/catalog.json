@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
-    "fondos": 70,
-    "movimiento": 42,
-    "tonos_llamada": 66,
-    "notificaciones": 50
+    "fondos": 72,
+    "movimiento": 43,
+    "tonos_llamada": 68,
+    "notificaciones": 52
   },
   "items": [
     {
@@ -98,6 +98,15 @@
       "url": "assets/fondos/cafe-1-lluvia-ventana.jpg",
       "miniatura": "assets/fondos/cafe-1-lluvia-ventana.jpg",
       "tamano_bytes": 472508
+    },
+    {
+      "id": "fondo-mexico-2-calle-bugambilias",
+      "nombre": "Calle colonial con bugambilias",
+      "categoria": "México",
+      "tipo": "fondo",
+      "url": "assets/fondos/mexico-2-calle-bugambilias.jpg",
+      "miniatura": "assets/fondos/mexico-2-calle-bugambilias.jpg",
+      "tamano_bytes": 799838
     },
     {
       "id": "fondo-ciudad-2-calle-lluviosa",
@@ -442,6 +451,15 @@
       "tamano_bytes": 539824
     },
     {
+      "id": "fondo-espacio-7-nebulosa-violeta",
+      "nombre": "Nebulosa violeta sobre montañas",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-7-nebulosa-violeta.jpg",
+      "miniatura": "assets/fondos/espacio-7-nebulosa-violeta.jpg",
+      "tamano_bytes": 472450
+    },
+    {
       "id": "fondo-navidad-1-nochebuena",
       "nombre": "Nochebuena con luces",
       "categoria": "Navidad",
@@ -707,6 +725,16 @@
       "url": "assets/movimiento/cascada.mp4",
       "miniatura": null,
       "tamano_bytes": 13416878,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-chimenea-fuego",
+      "nombre": "Chimenea con fuego crepitante",
+      "categoria": "Invierno",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/chimenea-fuego.mp4",
+      "miniatura": "assets/movimiento/chimenea-fuego.jpg",
+      "tamano_bytes": 7673544,
       "duracion_seg": 10.0
     },
     {
@@ -1400,6 +1428,16 @@
       "duracion_seg": 20.0
     },
     {
+      "id": "tono-naturaleza-8-lluvia-tejado",
+      "nombre": "Lluvia en el tejado",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-8-lluvia-tejado.mp3",
+      "miniatura": null,
+      "tamano_bytes": 308079,
+      "duracion_seg": 19.2
+    },
+    {
       "id": "tono-relajante-2-lluvia-suave",
       "nombre": "Lluvia suave",
       "categoria": "Relajante",
@@ -1660,6 +1698,16 @@
       "duracion_seg": 21.0
     },
     {
+      "id": "tono-clasico-14-vals-de-la-nieve",
+      "nombre": "Vals de la nieve",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-14-vals-de-la-nieve.mp3",
+      "miniatura": null,
+      "tamano_bytes": 350293,
+      "duracion_seg": 21.8
+    },
+    {
       "id": "tono-clasico-13-vals-de-las-flores",
       "nombre": "Vals de las flores",
       "categoria": "Clásico",
@@ -1790,6 +1838,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-52-brillo-navideno",
+      "nombre": "Brillo navideño",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-52-brillo-navideno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
       "id": "notif-notificaciones-50-brisa-de-la-manana",
       "nombre": "Brisa de la mañana",
       "categoria": "Notificaciones",
@@ -1825,6 +1883,16 @@
       "categoria": "Notificaciones",
       "tipo": "notificacion",
       "url": "assets/tonos/notificaciones-21-campana-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-51-campana-de-invierno",
+      "nombre": "Campana de invierno",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-51-campana-de-invierno.mp3",
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
