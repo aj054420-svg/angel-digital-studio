@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
-    "fondos": 72,
-    "movimiento": 43,
-    "tonos_llamada": 68,
-    "notificaciones": 52
+    "fondos": 74,
+    "movimiento": 44,
+    "tonos_llamada": 70,
+    "notificaciones": 54
   },
   "items": [
     {
@@ -595,6 +595,15 @@
       "tamano_bytes": 697793
     },
     {
+      "id": "fondo-ciudad-3-torre-eiffel",
+      "nombre": "Torre Eiffel al atardecer",
+      "categoria": "Ciudad",
+      "tipo": "fondo",
+      "url": "assets/fondos/ciudad-3-torre-eiffel.jpg",
+      "miniatura": "assets/fondos/ciudad-3-torre-eiffel.jpg",
+      "tamano_bytes": 858762
+    },
+    {
       "id": "fondo-oceano-3-tortuga-marina",
       "nombre": "Tortuga marina",
       "categoria": "Océano",
@@ -629,6 +638,15 @@
       "url": "assets/fondos/naturaleza-1.jpg",
       "miniatura": "assets/fondos/naturaleza-1.jpg",
       "tamano_bytes": 648060
+    },
+    {
+      "id": "fondo-oceano-6-velero-atardecer",
+      "nombre": "Velero al atardecer",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-6-velero-atardecer.jpg",
+      "miniatura": "assets/fondos/oceano-6-velero-atardecer.jpg",
+      "tamano_bytes": 680201
     },
     {
       "id": "fondo-volcan-atardecer",
@@ -1088,6 +1106,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-volcan-lava",
+      "nombre": "Volcán con lava fluyendo",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/volcan-lava.mp4",
+      "miniatura": "assets/movimiento/volcan-lava.jpg",
+      "tamano_bytes": 3757343,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "tono-alarma-3-amanecer",
       "nombre": "Amanecer",
       "categoria": "Alarma",
@@ -1233,6 +1261,16 @@
       "categoria": "Relajante",
       "tipo": "tono_llamada",
       "url": "assets/tonos/relajante-11-brisa-de-estrellas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-relajante-12-brisa-de-la-montana",
+      "nombre": "Brisa de la montaña",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-12-brisa-de-la-montana.mp3",
       "miniatura": null,
       "tamano_bytes": 321036,
       "duracion_seg": 20.0
@@ -1738,6 +1776,16 @@
       "duracion_seg": 21.0
     },
     {
+      "id": "tono-clasico-15-vals-de-los-girasoles",
+      "nombre": "Vals de los girasoles",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-15-vals-de-los-girasoles.mp3",
+      "miniatura": null,
+      "tamano_bytes": 344024,
+      "duracion_seg": 21.4
+    },
+    {
       "id": "tono-clasico-10-vals-de-medianoche",
       "nombre": "Vals de medianoche",
       "categoria": "Clásico",
@@ -2088,6 +2136,16 @@
       "duracion_seg": 2.5
     },
     {
+      "id": "notif-notificaciones-53-gota-de-estrella",
+      "nombre": "Gota de estrella",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-53-gota-de-estrella.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
+    },
+    {
       "id": "notif-notificaciones-22-gota-rocio",
       "nombre": "Gota de rocío",
       "categoria": "Notificaciones",
@@ -2206,6 +2264,16 @@
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-54-susurro-de-campana",
+      "nombre": "Susurro de campana",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-54-susurro-de-campana.mp3",
+      "miniatura": null,
+      "tamano_bytes": 65245,
+      "duracion_seg": 4.0
     },
     {
       "id": "notif-notificaciones-42-susurro-de-estrella",
