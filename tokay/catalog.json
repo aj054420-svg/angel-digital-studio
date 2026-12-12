@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
-    "fondos": 74,
-    "movimiento": 44,
-    "tonos_llamada": 70,
-    "notificaciones": 54
+    "fondos": 76,
+    "movimiento": 45,
+    "tonos_llamada": 72,
+    "notificaciones": 56
   },
   "items": [
     {
@@ -370,6 +370,15 @@
       "tamano_bytes": 749568
     },
     {
+      "id": "fondo-animales-11-koala-eucalipto",
+      "nombre": "Koala en rama de eucalipto",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-11-koala-eucalipto.jpg",
+      "miniatura": "assets/fondos/animales-11-koala-eucalipto.jpg",
+      "tamano_bytes": 280595
+    },
+    {
       "id": "fondo-naturaleza-8-lago-amanecer",
       "nombre": "Lago al amanecer",
       "categoria": "Naturaleza",
@@ -566,6 +575,15 @@
       "url": "assets/fondos/autos-2.jpg",
       "miniatura": "assets/fondos/autos-2.jpg",
       "tamano_bytes": 478542
+    },
+    {
+      "id": "fondo-desierto-2-salinas-atardecer",
+      "nombre": "Salinas al atardecer",
+      "categoria": "Desierto",
+      "tipo": "fondo",
+      "url": "assets/fondos/desierto-2-salinas-atardecer.jpg",
+      "miniatura": "assets/fondos/desierto-2-salinas-atardecer.jpg",
+      "tamano_bytes": 267736
     },
     {
       "id": "fondo-ciudad-1-skyline",
@@ -1036,6 +1054,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-pinguino-nieve",
+      "nombre": "Pingüino bebé en la nieve",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/pinguino-nieve.mp4",
+      "miniatura": "assets/movimiento/pinguino-nieve.jpg",
+      "tamano_bytes": 4127977,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-nieve-pueblo-navideno",
       "nombre": "Pueblo navideño con nieve",
       "categoria": "Invierno",
@@ -1211,6 +1239,16 @@
       "categoria": "Divertido",
       "tipo": "tono_llamada",
       "url": "assets/tonos/divertido-11-baile-del-cangrejo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 321036,
+      "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-divertido-12-baile-del-pinguino",
+      "nombre": "Baile del pingüino",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-12-baile-del-pinguino.mp3",
       "miniatura": null,
       "tamano_bytes": 321036,
       "duracion_seg": 20.0
@@ -1454,6 +1492,16 @@
       "miniatura": null,
       "tamano_bytes": 321036,
       "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-electronica-21-latido-cosmico",
+      "nombre": "Latido cósmico",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-21-latido-cosmico.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
     },
     {
       "id": "tono-naturaleza-4-lluvia-bosque",
@@ -2096,6 +2144,16 @@
       "duracion_seg": 2.5
     },
     {
+      "id": "notif-notificaciones-55-destello-de-cristal",
+      "nombre": "Destello de cristal",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-55-destello-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
       "id": "notif-notificaciones-1-ding",
       "nombre": "Ding",
       "categoria": "Notificaciones",
@@ -2114,6 +2172,16 @@
       "miniatura": null,
       "tamano_bytes": 41004,
       "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-56-eco-de-campana",
+      "nombre": "Eco de campana",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-56-eco-de-campana.mp3",
+      "miniatura": null,
+      "tamano_bytes": 65245,
+      "duracion_seg": 4.0
     },
     {
       "id": "notif-notificaciones-16-estrellita",
