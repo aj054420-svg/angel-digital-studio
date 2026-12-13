@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
-    "fondos": 76,
-    "movimiento": 45,
-    "tonos_llamada": 72,
-    "notificaciones": 56
+    "fondos": 78,
+    "movimiento": 46,
+    "tonos_llamada": 74,
+    "notificaciones": 58
   },
   "items": [
     {
@@ -89,6 +89,15 @@
       "url": "assets/fondos/animales-4-buho-nieve.jpg",
       "miniatura": "assets/fondos/animales-4-buho-nieve.jpg",
       "tamano_bytes": 454548
+    },
+    {
+      "id": "fondo-animales-12-caballo-pradera",
+      "nombre": "Caballo salvaje en la pradera",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-12-caballo-pradera.jpg",
+      "miniatura": "assets/fondos/animales-12-caballo-pradera.jpg",
+      "tamano_bytes": 406293
     },
     {
       "id": "fondo-cafe-1-lluvia-ventana",
@@ -586,6 +595,15 @@
       "tamano_bytes": 267736
     },
     {
+      "id": "fondo-espacio-8-saturno-anillos",
+      "nombre": "Saturno con sus anillos",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-8-saturno-anillos.jpg",
+      "miniatura": "assets/fondos/espacio-8-saturno-anillos.jpg",
+      "tamano_bytes": 446152
+    },
+    {
       "id": "fondo-ciudad-1-skyline",
       "nombre": "Skyline con luces",
       "categoria": "Ciudad nocturna",
@@ -831,6 +849,16 @@
       "url": "assets/movimiento/gata-elegante-humo.mp4",
       "miniatura": "assets/movimiento/gata-elegante-humo.jpg",
       "tamano_bytes": 2779000,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-gatito-astronauta",
+      "nombre": "Gatito astronauta flotando entre estrellas",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gatito-astronauta.mp4",
+      "miniatura": "assets/movimiento/gatito-astronauta.jpg",
+      "tamano_bytes": 3195163,
       "duracion_seg": 10.0
     },
     {
@@ -1314,6 +1342,16 @@
       "duracion_seg": 20.0
     },
     {
+      "id": "tono-relajante-13-brisa-del-lago",
+      "nombre": "Brisa del lago",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-13-brisa-del-lago.mp3",
+      "miniatura": null,
+      "tamano_bytes": 354891,
+      "duracion_seg": 22.1
+    },
+    {
       "id": "tono-relajante-6-brisa-nocturna",
       "nombre": "Brisa nocturna",
       "categoria": "Relajante",
@@ -1642,6 +1680,16 @@
       "miniatura": null,
       "tamano_bytes": 241206,
       "duracion_seg": 15.0
+    },
+    {
+      "id": "tono-electronica-22-pulso-lunar",
+      "nombre": "Pulso lunar",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-22-pulso-lunar.mp3",
+      "miniatura": null,
+      "tamano_bytes": 378297,
+      "duracion_seg": 23.6
     },
     {
       "id": "tono-electronica-1-pulso-neon",
@@ -2104,6 +2152,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-57-chispa-de-cristal",
+      "nombre": "Chispa de cristal",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-57-chispa-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
       "id": "notif-notificaciones-23-colibri",
       "nombre": "Colibrí",
       "categoria": "Notificaciones",
@@ -2179,6 +2237,16 @@
       "categoria": "Notificaciones",
       "tipo": "notificacion",
       "url": "assets/tonos/notificaciones-56-eco-de-campana.mp3",
+      "miniatura": null,
+      "tamano_bytes": 65245,
+      "duracion_seg": 4.0
+    },
+    {
+      "id": "notif-notificaciones-58-eco-de-estrella",
+      "nombre": "Eco de estrella",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-58-eco-de-estrella.mp3",
       "miniatura": null,
       "tamano_bytes": 65245,
       "duracion_seg": 4.0
