@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "base_url": "https://aj054420-svg.github.io/angel-digital-studio/tokay/",
   "totales": {
-    "fondos": 78,
-    "movimiento": 46,
-    "tonos_llamada": 74,
-    "notificaciones": 58
+    "fondos": 80,
+    "movimiento": 47,
+    "tonos_llamada": 76,
+    "notificaciones": 60
   },
   "items": [
     {
@@ -208,6 +208,15 @@
       "tamano_bytes": 829717
     },
     {
+      "id": "fondo-animales-13-cisne-lago",
+      "nombre": "Cisne blanco en el lago al amanecer",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-13-cisne-lago.jpg",
+      "miniatura": "assets/fondos/animales-13-cisne-lago.jpg",
+      "tamano_bytes": 329832
+    },
+    {
       "id": "fondo-futurista-1-ciudad",
       "nombre": "Ciudad futurista",
       "categoria": "Futurista",
@@ -260,6 +269,15 @@
       "url": "assets/fondos/autos-1.jpg",
       "miniatura": "assets/fondos/autos-1.jpg",
       "tamano_bytes": 496796
+    },
+    {
+      "id": "fondo-autos-4-deportivo-montana",
+      "nombre": "Deportivo rojo en carretera de montaña",
+      "categoria": "Autos",
+      "tipo": "fondo",
+      "url": "assets/fondos/autos-4-deportivo-montana.jpg",
+      "miniatura": "assets/fondos/autos-4-deportivo-montana.jpg",
+      "tamano_bytes": 549851
     },
     {
       "id": "fondo-fantasia-2-dragon-fuego",
@@ -772,6 +790,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-buho-bosque-nevado",
+      "nombre": "Búho volando en bosque nevado",
+      "categoria": "Animales",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/buho-bosque-nevado.mp4",
+      "miniatura": "assets/movimiento/buho-bosque-nevado.jpg",
+      "tamano_bytes": 8408184,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-cascada",
       "nombre": "Cascada",
       "categoria": "Naturaleza",
@@ -1202,6 +1230,16 @@
       "duracion_seg": 19.2
     },
     {
+      "id": "tono-electronica-23-arco-de-neon",
+      "nombre": "Arco de neón",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-23-arco-de-neon.mp3",
+      "miniatura": null,
+      "tamano_bytes": 365340,
+      "duracion_seg": 22.8
+    },
+    {
       "id": "tono-relajante-4-atardecer",
       "nombre": "Atardecer",
       "categoria": "Relajante",
@@ -1340,6 +1378,16 @@
       "miniatura": null,
       "tamano_bytes": 321036,
       "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-relajante-14-brisa-del-bosque",
+      "nombre": "Brisa del bosque",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-14-brisa-del-bosque.mp3",
+      "miniatura": null,
+      "tamano_bytes": 374535,
+      "duracion_seg": 23.3
     },
     {
       "id": "tono-relajante-13-brisa-del-lago",
@@ -1982,6 +2030,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-59-brillo-de-nieve",
+      "nombre": "Brillo de nieve",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-59-brillo-de-nieve.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
+    },
+    {
       "id": "notif-notificaciones-52-brillo-navideno",
       "nombre": "Brillo navideño",
       "categoria": "Notificaciones",
@@ -2250,6 +2308,16 @@
       "miniatura": null,
       "tamano_bytes": 65245,
       "duracion_seg": 4.0
+    },
+    {
+      "id": "notif-notificaciones-60-eco-de-luna",
+      "nombre": "Eco de luna",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-60-eco-de-luna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 73186,
+      "duracion_seg": 4.5
     },
     {
       "id": "notif-notificaciones-16-estrellita",
