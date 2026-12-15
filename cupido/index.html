@@ -117,14 +117,16 @@
   </div>
 
   <div class="card">
-    <h2>💡 Consejos: cómo empezar la plática</h2>
-    <p class="hint" style="margin-top:0">El primer mensaje decide si te contesta o te deja en visto. La regla de oro: nada de "hola" seco. Comenta algo de su foto o su perfil, con humor y una pregunta fácil de responder.</p>
-    <div class="reply"><p><b>1. Comenta su foto, no su cuerpo.</b> "Esa foto en la playa se ve de otro nivel 😎 ¿es de vacaciones o vives cerca del mar?" Funciona porque es específico y termina en pregunta.</p></div>
-    <div class="reply"><p><b>2. Pregunta de dos opciones.</b> "Pregunta seria: ¿equipo tacos al pastor o equipo pizza? De tu respuesta depende todo 😏" Es fácil de contestar y abre debate juguetón.</p></div>
-    <div class="reply"><p><b>3. Humor sobre ti, no sobre ella.</b> "Confieso que practiqué este mensaje tres veces y aun así salió así 😅 ¿me das otra oportunidad o ya perdí?" La risa baja la guardia.</p></div>
-    <div class="reply"><p><b>4. Lo que NO debes hacer.</b> Nada de "hola hermosa", piropos exagerados, mandar 5 mensajes seguidos si no contesta, ni preguntar "¿por qué no contestas?". Un mensaje, y a esperar.</p></div>
-    <div class="reply"><p><b>5. Lee las señales.</b> Si responde con preguntas, emojis y mensajes largos, hay interés: sigue y sube el coqueteo poco a poco. Si responde "jaja", "sí", "ok" tres veces seguidas, no insistas: cambia de tema una vez o déjala en paz con clase.</p></div>
-    <div class="reply"><p><b>6. Del chat a la cita.</b> Cuando la plática fluya (risas, preguntas de vuelta), propón algo simple y con salida fácil: "Me caes bien por aquí, ¿qué tal un café esta semana y lo comprobamos en persona? ☕" Si dice que no, acepta con buena onda, sin rogar.</p></div>
+    <h2>💡 Consejos según tu momento</h2>
+    <p class="hint" style="margin-top:0">Cada plática está en un punto distinto. Elige en cuál estás y te damos los consejos de esa etapa.</p>
+    <div class="tones" id="etapas">
+      <button class="tone etapa active" data-etapa="empezar">🌱 Empezar</button>
+      <button class="tone etapa" data-etapa="mantener">🔥 Mantenerla viva</button>
+      <button class="tone etapa" data-etapa="revivir">💀 Se está muriendo</button>
+      <button class="tone etapa" data-etapa="cita">☕ Invitarla a salir</button>
+      <button class="tone etapa" data-etapa="senales">👀 Leer señales</button>
+    </div>
+    <div id="consejos"></div>
     <p class="hint">¿Ya te contestó y no sabes qué sigue? Sube la captura arriba y Flecha Cupido te da la respuesta. 🏹</p>
   </div>
 
@@ -139,7 +141,51 @@
 
 <script>
 const $ = id => document.getElementById(id);
-let tone = document.querySelector('.tone.active').dataset.tone;
+
+const CONSEJOS = {
+  empezar: [
+    ['Nada de "hola" seco.', 'Comenta algo de su foto o perfil con humor y pregunta fácil: "Esa foto en la playa se ve de otro nivel 😎 ¿vacaciones o vives cerca del mar?"'],
+    ['Pregunta de dos opciones.', '"Pregunta seria: ¿equipo tacos al pastor o equipo pizza? De tu respuesta depende todo 😏" Fácil de contestar y abre debate juguetón.'],
+    ['Humor sobre ti, no sobre ella.', '"Confieso que practiqué este mensaje tres veces y aun así salió así 😅 ¿me das otra oportunidad o ya perdí?" La risa baja la guardia.'],
+    ['Un mensaje y a esperar.', 'Nada de piropos exagerados ni 5 mensajes seguidos. Si no contesta en un día, no insistas: el interés no se ruega.']
+  ],
+  mantener: [
+    ['Preguntas que abren historias.', 'Cambia el "¿qué haces?" por "¿qué fue lo mejor y lo peor de tu día?" Las respuestas largas crean conexión.'],
+    ['Recuerda detalles.', 'Si mencionó a su perro, su trabajo o un plan, pregúntale después cómo le fue. Nada enamora más que sentirse escuchada.'],
+    ['Coqueteo poco a poco.', 'Sube la intensidad de a un paso: un cumplido, una broma con doble sentido ligero, y observa si ella sigue el juego antes de subir más.'],
+    ['No seas interrogatorio.', 'Alterna: pregunta, cuenta algo tuyo, broma, pregunta. La plática es ping-pong, no entrevista de trabajo.']
+  ],
+  revivir: [
+    ['No preguntes "¿por qué no contestas?".', 'Eso presiona y aleja. Mejor entra con algo nuevo y ligero, como si nada: una foto, un meme o "vi esto y me acordé de ti".'],
+    ['Cambia el tema por completo.', 'Si la plática murió en un tema, no lo revivas: abre otro con energía. "Ok, cambio de tema radical: ¿cuál es tu talento más inútil? El mío es..."'],
+    ['Un solo intento, con clase.', 'Si después de revivirla sigue con "jaja" y "sí", suéltala. Insistir baja tu valor; retirarte con buena onda lo sube.'],
+    ['El silencio también comunica.', 'No contestes al instante siempre. Tener vida propia es atractivo; estar disponible 24/7 esperando su mensaje, no.']
+  ],
+  cita: [
+    ['Propón algo simple y con salida fácil.', '"Me caes bien por aquí, ¿qué tal un café esta semana y lo comprobamos en persona? ☕" Café o helado, lugar público, sin compromiso largo.'],
+    ['Da dos opciones de día.', '"¿Te queda mejor el jueves o el sábado?" Es más fácil decir sí a elegir día que a un sí/no en seco.'],
+    ['El momento correcto.', 'Cuando haya risas, preguntas de vuelta y plática fluida varios días. Ni al primer día (espanta) ni al mes (te vuelves su amigo de chat).'],
+    ['Si dice que no, buena onda.', '"Va, sin problema, aquí seguimos platicando 😊" Sin rogar ni enojarte. A veces un no es "todavía no", y tu reacción decide si habrá otra oportunidad.']
+  ],
+  senales: [
+    ['Señales de interés.', 'Te hace preguntas, manda mensajes largos, usa emojis, contesta rápido, te cuenta cosas personales o busca pretextos para seguir la plática. Ahí sí, avanza.'],
+    ['Señales de desinterés.', '"Jaja", "sí", "ok", tarda horas siempre y nunca pregunta nada de ti. Tres seguidas así: cambia de tema una vez o déjala en paz con clase.'],
+    ['La prueba del espejo.', 'Ella iguala tu energía: si tú coqueteas y ella coquetea de vuelta, hay camino. Si tú das 100 y ella da 10, no es timidez, es desinterés.'],
+    ['Respeta el no.', 'Si dice que tiene novio, que no busca nada o deja de contestar, acepta y sigue tu camino. La insistencia nunca convierte un no en sí, solo te hace ver mal.']
+  ]
+};
+function pintarConsejos(etapa) {
+  document.getElementById('consejos').innerHTML = CONSEJOS[etapa].map((c, i) =>
+    '<div class="reply"><p><b>' + (i + 1) + '. ' + c[0] + '</b> ' + c[1] + '</p></div>').join('');
+}
+document.querySelectorAll('.etapa').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.etapa').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  pintarConsejos(b.dataset.etapa);
+});
+pintarConsejos('empezar');
+
+let tone = document.querySelector('#tones .tone.active').dataset.tone;
 let imageData = null;
 
 $('geminiKey').value = localStorage.getItem('cupido_gemini') || '';
@@ -164,7 +210,7 @@ $('saveKeys').onclick = () => {
 
 $('tones').addEventListener('click', e => {
   if (!e.target.classList.contains('tone')) return;
-  document.querySelectorAll('.tone').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('#tones .tone').forEach(b => b.classList.remove('active'));
   e.target.classList.add('active');
   tone = e.target.dataset.tone;
 });
