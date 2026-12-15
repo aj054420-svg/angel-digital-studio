@@ -139,14 +139,44 @@ async function askGemini(prompt) {
   if (!key) throw new Error('sin clave Gemini');
   const parts = [{ text: prompt }];
   if (imageData) parts.push({ inline_data: { mime_type: imageData.mime, data: imageData.base64 } });
-  const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=' + encodeURIComponent(key), {
+  const models = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-flash-latest', 'gemini-2.5-flash-lite'];
+  let lastErr = null;
+  for (const model of models) {
+    try {
+      const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + encodeURIComponent(key), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ contents: [{ parts }] })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        const msg = (data.error && data.error.message) || ('HTTP ' + res.status);
+        throw new Error(model + ': ' + msg);
+      }
+      return data.candidates[0].content.parts.map(p => p.text || '').join('');
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr || new Error('Gemini no respondió');
+}
+
+async function askGroqVision(prompt) {
+  const key = localStorage.getItem('cupido_groq');
+  if (!key || !imageData) throw new Error('sin clave Groq o sin imagen');
+  const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ contents: [{ parts }] })
+    headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+    body: JSON.stringify({
+      model: 'qwen/qwen3.8-27b',
+      messages: [{ role: 'user', content: [
+        { type: 'text', text: prompt },
+        { type: 'image_url', image_url: { url: 'data:' + imageData.mime + ';base64,' + imageData.base64 } }
+      ]}],
+      temperature: 0.9
+    })
   });
-  if (!res.ok) throw new Error('Gemini ' + res.status);
-  const data = await res.json();
-  return data.candidates[0].content.parts.map(p => p.text || '').join('');
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error('Groq visión: ' + ((data.error && data.error.message) || res.status));
+  return data.choices[0].message.content;
 }
 
 async function askGroq(prompt) {
@@ -181,21 +211,17 @@ $('goBtn').onclick = async () => {
   let text = null, used = '';
   try {
     // Con captura manda Gemini (lee imágenes); sin captura, Groq primero (más cuota gratis)
-    if (imageData) { text = await askGemini(prompt); used = 'Gemini'; }
-    else {
+    if (imageData) {
+      try { text = await askGemini(prompt); used = 'Gemini'; }
+      catch (e) { text = await askGroqVision(prompt); used = 'Groq'; }
+    } else {
       try { text = await askGroq(prompt); used = 'Groq'; }
       catch (e) { text = await askGemini(prompt); used = 'Gemini'; }
     }
   } catch (e) {
-    // Respaldo: si falló uno, intenta el otro (sin imagen si hace falta)
-    try {
-      if (used !== 'Groq' && !imageData) { text = await askGroq(prompt); used = 'Groq'; }
-      else throw e;
-    } catch (e2) {
-      $('status').textContent = 'Algo falló (' + e.message + '). Revisa tus claves o espera un minuto: la cuota gratis tiene límite por minuto/día.';
-      $('goBtn').disabled = false;
-      return;
-    }
+    $('status').textContent = 'Algo falló: ' + e.message + ' — revisa tus claves o espera un minuto, la cuota gratis tiene límite por minuto/día.';
+    $('goBtn').disabled = false;
+    return;
   }
   const lines = text.split('\n').map(s => s.replace(/^\s*\d+[\.\)]\s*/, '').trim()).filter(Boolean).slice(0, 3);
   $('status').textContent = 'Listo, vía ' + used + ' ✔ Toca Copiar y pégala en el chat:';
