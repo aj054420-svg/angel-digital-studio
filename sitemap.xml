@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://aj054420-svg.github.io/angel-digital-studio/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://angel-digital-studio.github.io/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://aj054420-svg.github.io/angel-digital-studio/tokay/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://angel-digital-studio.github.io/tokay/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://angel-digital-studio.github.io/cupido/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 </urlset>
