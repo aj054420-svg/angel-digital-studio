@@ -1,51 +1,84 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cupido IA — Respuestas para ligar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Flecha Cupido — Respuestas para ligar con IA</title>
+<meta name="description" content="La flecha perfecta para cada mensaje. Sube la captura, elige el tono y copia la respuesta ideal. Gratis.">
+<meta name="theme-color" content="#b45eff">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Flecha Cupido 🏹💘">
+<meta property="og:description" content="La flecha perfecta para cada mensaje. Respuestas para ligar con IA, gratis.">
+<meta property="og:image" content="icon-512.png">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #14101d; color: #f3eefc; min-height: 100vh; padding: 16px; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #14101d; color: #f3eefc; min-height: 100vh; padding: 16px 16px 40px; }
   .wrap { max-width: 560px; margin: 0 auto; }
-  header { text-align: center; padding: 18px 0 10px; }
-  header h1 { font-size: 2rem; background: linear-gradient(90deg,#ff5e8a,#b45eff); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  header p { color: #b9aed6; font-size: .95rem; margin-top: 4px; }
-  .card { background: #1e1830; border: 1px solid #332a52; border-radius: 16px; padding: 16px; margin-top: 14px; }
+  header { text-align: center; padding: 14px 0 6px; }
+  header img { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 8px 30px rgba(255,94,138,.35); }
+  header h1 { font-size: 2.1rem; margin-top: 10px; background: linear-gradient(90deg,#ff5e8a,#b45eff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  header p { color: #b9aed6; font-size: .98rem; margin-top: 4px; }
+  .badge { display: inline-block; margin-top: 10px; background: #241c3d; border: 1px solid #4a3a7a; color: #d9cfff; padding: 5px 12px; border-radius: 999px; font-size: .82rem; }
+  .card { background: #1e1830; border: 1px solid #332a52; border-radius: 18px; padding: 16px; margin-top: 14px; }
   .card h2 { font-size: 1rem; margin-bottom: 10px; color: #e6dcff; }
-  textarea, input[type=text], input[type=password] { width: 100%; background: #14101d; border: 1px solid #3a2f5e; border-radius: 10px; color: #f3eefc; padding: 11px; font-size: 1rem; font-family: inherit; }
-  textarea { min-height: 92px; resize: vertical; }
-  label { display: block; font-size: .85rem; color: #b9aed6; margin: 10px 0 5px; }
+  textarea, input[type=password] { width: 100%; background: #14101d; border: 1px solid #3a2f5e; border-radius: 12px; color: #f3eefc; padding: 12px; font-size: 1rem; font-family: inherit; }
+  textarea { min-height: 88px; resize: vertical; }
+  label { display: block; font-size: .85rem; color: #b9aed6; margin: 12px 0 5px; }
+  label a { color: #ff8fb0; }
   .tones { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tone { border: 1px solid #4a3a7a; background: #241c3d; color: #d9cfff; padding: 9px 14px; border-radius: 999px; font-size: .95rem; cursor: pointer; }
-  .tone.active { background: linear-gradient(90deg,#ff5e8a,#b45eff); color: #fff; border-color: transparent; font-weight: 600; }
-  .btn { width: 100%; border: 0; border-radius: 12px; padding: 15px; font-size: 1.05rem; font-weight: 700; cursor: pointer; margin-top: 14px; background: linear-gradient(90deg,#ff5e8a,#b45eff); color: #fff; }
-  .btn:disabled { opacity: .55; }
-  .btn2 { background: #2a2147; color: #d9cfff; border: 1px solid #4a3a7a; font-weight: 600; }
-  #preview { max-width: 100%; border-radius: 12px; margin-top: 10px; display: none; }
-  .reply { background: #241c3d; border: 1px solid #3a2f5e; border-radius: 12px; padding: 13px; margin-top: 10px; }
-  .reply p { font-size: 1.02rem; line-height: 1.45; }
-  .reply button { margin-top: 9px; background: #ff5e8a; color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font-weight: 600; cursor: pointer; }
-  .hint { font-size: .83rem; color: #9a8fc0; margin-top: 8px; line-height: 1.45; }
+  .tone { border: 1px solid #4a3a7a; background: #241c3d; color: #d9cfff; padding: 10px 15px; border-radius: 999px; font-size: .95rem; cursor: pointer; transition: transform .08s; }
+  .tone:active { transform: scale(.95); }
+  .tone.active { background: linear-gradient(90deg,#ff5e8a,#b45eff); color: #fff; border-color: transparent; font-weight: 700; }
+  .btn { width: 100%; border: 0; border-radius: 14px; padding: 16px; font-size: 1.08rem; font-weight: 800; cursor: pointer; margin-top: 14px; background: linear-gradient(90deg,#ff5e8a,#b45eff); color: #fff; box-shadow: 0 6px 24px rgba(180,94,255,.35); }
+  .btn:active { transform: scale(.98); }
+  .btn:disabled { opacity: .55; box-shadow: none; }
+  .btn2 { background: #2a2147; color: #d9cfff; border: 1px solid #4a3a7a; font-weight: 700; box-shadow: none; }
+  #preview { max-width: 100%; border-radius: 14px; margin-top: 12px; display: none; }
+  .reply { background: #241c3d; border: 1px solid #3a2f5e; border-radius: 14px; padding: 14px; margin-top: 10px; animation: pop .25s ease; }
+  @keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .reply p { font-size: 1.05rem; line-height: 1.45; }
+  .reply .row { display: flex; gap: 8px; margin-top: 10px; }
+  .reply button { background: #ff5e8a; color: #fff; border: 0; border-radius: 9px; padding: 9px 16px; font-weight: 700; cursor: pointer; font-size: .95rem; }
+  .reply button.fav { background: #2a2147; border: 1px solid #4a3a7a; }
+  .hint { font-size: .84rem; color: #9a8fc0; margin-top: 9px; line-height: 1.5; }
   .hint a { color: #ff8fb0; }
-  #status { text-align: center; color: #cbbfff; margin-top: 12px; font-size: .95rem; min-height: 1.2em; }
-  details summary { cursor: pointer; color: #d9cfff; font-weight: 600; }
+  #status { text-align: center; color: #cbbfff; margin-top: 13px; font-size: .95rem; min-height: 1.25em; line-height: 1.45; }
+  details summary { cursor: pointer; color: #d9cfff; font-weight: 700; }
   .ok { color: #7be495; }
+  .hist-item { border-top: 1px solid #332a52; padding: 10px 0; font-size: .95rem; line-height: 1.45; }
+  .hist-item:first-of-type { border-top: 0; }
+  .hist-item small { color: #9a8fc0; display: block; margin-bottom: 3px; }
+  .steps { display: flex; gap: 8px; margin-top: 12px; }
+  .step { flex: 1; background: #1e1830; border: 1px solid #332a52; border-radius: 14px; padding: 12px 8px; text-align: center; font-size: .82rem; color: #b9aed6; line-height: 1.4; }
+  .step b { display: block; font-size: 1.3rem; margin-bottom: 4px; }
+  footer { text-align: center; margin-top: 22px; color: #9a8fc0; font-size: .84rem; line-height: 1.6; }
+  .spin { display: inline-block; animation: spin 1s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>💘 Cupido IA</h1>
-    <p>Sube la captura o pega lo que te dijeron y te doy respuestas listas para copiar.</p>
+    <img src="icon-192.png" alt="Flecha Cupido">
+    <h1>Flecha Cupido</h1>
+    <p>La flecha perfecta para cada mensaje 🏹💘</p>
+    <span class="badge">✨ Gratis · Sin registro · Hecho en México 🇲🇽</span>
+    <div class="steps">
+      <div class="step"><b>📸</b>Sube la captura</div>
+      <div class="step"><b>😏</b>Elige el tono</div>
+      <div class="step"><b>💘</b>Copia y manda</div>
+    </div>
   </header>
 
   <div class="card">
     <details id="keysBox">
       <summary>🔑 Tus claves gratis (se guardan solo en tu celular)</summary>
-      <label>Clave de Gemini (lee capturas) — gratis en aistudio.google.com/apikey</label>
+      <p class="hint">Flecha Cupido usa tu propia IA gratis, por eso no cobra suscripción como otras apps. Solo necesitas pegar tus dos claves una vez:</p>
+      <label>1. Clave de Gemini (lee capturas) — créala gratis en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a></label>
       <input type="password" id="geminiKey" placeholder="Pega aquí tu clave de Gemini" autocomplete="off">
-      <label>Clave de Groq (respuestas rápidas) — gratis en console.groq.com/keys</label>
+      <label>2. Clave de Groq (respuestas rápidas) — créala gratis en <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a></label>
       <input type="password" id="groqKey" placeholder="Pega aquí tu clave de Groq" autocomplete="off">
       <button class="btn btn2" id="saveKeys">Guardar claves</button>
       <p class="hint" id="keysStatus"></p>
@@ -56,8 +89,9 @@
     <h2>1. La conversación</h2>
     <button class="btn btn2" id="pickBtn" style="margin-top:0">📸 Subir captura de pantalla</button>
     <input type="file" id="fileInput" accept="image/*" hidden>
-    <img id="preview" alt="Captura">
-    <label>O pega aquí lo que te escribió (o el contexto):</label>
+    <img id="preview" alt="Captura de la conversación">
+    <button class="btn btn2" id="clearImg" style="display:none">Quitar captura</button>
+    <label>O escribe lo que te dijeron (o el contexto):</label>
     <textarea id="context" placeholder="Ej. Me dijo: 'De que o q' después de que le pregunté cuál es el secreto..."></textarea>
   </div>
 
@@ -70,23 +104,37 @@
       <button class="tone" data-tone="romántico y dulce, detallista">🥰 Romántico</button>
       <button class="tone" data-tone="directo y seguro, breve, para avanzar a WhatsApp o una cita">🎯 Directo</button>
     </div>
-    <button class="btn" id="goBtn">✨ Dame respuestas</button>
+    <button class="btn" id="goBtn">🏹 Dame respuestas</button>
     <div id="status"></div>
     <div id="results"></div>
+    <button class="btn btn2" id="againBtn" style="display:none">🔄 Otras 3 opciones</button>
   </div>
 
-  <p class="hint" style="text-align:center; margin-top:16px">Prototipo de Mopri 👾 · Las claves viven solo en tu celular, nadie más las ve.</p>
+  <div class="card" id="histCard" style="display:none">
+    <h2>⭐ Tus favoritas</h2>
+    <div id="history"></div>
+    <button class="btn btn2" id="clearHist">Borrar favoritas</button>
+  </div>
+
+  <button class="btn btn2" id="shareBtn">📤 Compartir Flecha Cupido</button>
+  <button class="btn btn2" id="installBtn" style="display:none">📲 Instalar como app</button>
+
+  <footer>
+    Flecha Cupido 🏹💘 · Tus claves y favoritas viven solo en tu celular.<br>
+    Úsala con respeto: la mejor flecha es la que la otra persona quiere recibir.
+  </footer>
 </div>
 
 <script>
 const $ = id => document.getElementById(id);
 let tone = document.querySelector('.tone.active').dataset.tone;
-let imageData = null; // {mime, base64}
+let imageData = null;
 
 $('geminiKey').value = localStorage.getItem('cupido_gemini') || '';
 $('groqKey').value = localStorage.getItem('cupido_groq') || '';
 if (!$('geminiKey').value && !$('groqKey').value) $('keysBox').open = true;
 updateKeysStatus();
+renderHistory();
 
 function updateKeysStatus() {
   const g = !!localStorage.getItem('cupido_gemini'), q = !!localStorage.getItem('cupido_groq');
@@ -98,7 +146,8 @@ $('saveKeys').onclick = () => {
   localStorage.setItem('cupido_gemini', $('geminiKey').value.trim());
   localStorage.setItem('cupido_groq', $('groqKey').value.trim());
   updateKeysStatus();
-  $('status').textContent = 'Claves guardadas ✔';
+  $('status').textContent = 'Claves guardadas ✔ Ya puedes pedir respuestas.';
+  $('keysBox').open = false;
 };
 
 $('tones').addEventListener('click', e => {
@@ -114,24 +163,42 @@ $('fileInput').onchange = () => {
   if (!f) return;
   const reader = new FileReader();
   reader.onload = () => {
-    const url = reader.result;
-    $('preview').src = url;
-    $('preview').style.display = 'block';
-    imageData = { mime: f.type || 'image/jpeg', base64: url.split(',')[1] };
+    const img = new Image();
+    img.onload = () => {
+      // Reducir la captura para que la IA la lea rápido y gaste menos cuota
+      const max = 1024;
+      const scale = Math.min(1, max / Math.max(img.width, img.height));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(img.width * scale);
+      canvas.height = Math.round(img.height * scale);
+      canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+      const url = canvas.toDataURL('image/jpeg', 0.85);
+      $('preview').src = url;
+      $('preview').style.display = 'block';
+      $('clearImg').style.display = 'block';
+      imageData = { mime: 'image/jpeg', base64: url.split(',')[1] };
+    };
+    img.src = reader.result;
   };
   reader.readAsDataURL(f);
+};
+$('clearImg').onclick = () => {
+  imageData = null;
+  $('preview').style.display = 'none';
+  $('clearImg').style.display = 'none';
+  $('fileInput').value = '';
 };
 
 function buildPrompt(contextText, fromImage) {
   return 'Eres un experto en ligar por mensajes en México, con humor mexicano natural, nada de frases traducidas ni cursis de España. ' +
     (fromImage
-      ? 'Te paso una captura de una conversación. Lee quién dijo qué: los mensajes de la derecha (azules) son míos, los de la izquierda son de la otra persona. '
+      ? 'Te paso una captura de una conversación. Lee quién dijo qué: los mensajes de la derecha (azules) son míos, los de la izquierda son de la otra persona. Responde al último mensaje de la otra persona. '
       : 'Te paso el contexto de una conversación. ') +
     (contextText ? 'Contexto extra que te doy: "' + contextText + '". ' : '') +
     'Dame exactamente 3 respuestas listas para enviar, en tono ' + tone + '. ' +
-    'Cada respuesta debe ser corta (1 o 2 líneas, como se escribe en Messenger/WhatsApp), natural, y dejar la conversación abierta para que la otra persona responda. ' +
-    'Nada vulgar ni irrespetuoso. Puedes usar un emoji por respuesta máximo. ' +
-    'Responde SOLO con las 3 opciones, una por línea, numeradas 1. 2. 3. Sin explicaciones.';
+    'Cada respuesta corta (1 o 2 líneas, como se escribe en Messenger/WhatsApp), natural, segura y que deje la conversación abierta. ' +
+    'Nada vulgar ni irrespetuoso. Máximo un emoji por respuesta. ' +
+    'Responde SOLO con las 3 opciones, una por línea, numeradas 1. 2. 3. Sin explicaciones ni comillas.';
 }
 
 async function askGemini(prompt) {
@@ -149,94 +216,136 @@ async function askGemini(prompt) {
         body: JSON.stringify({ contents: [{ parts }] })
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) {
-        const msg = (data.error && data.error.message) || ('HTTP ' + res.status);
-        throw new Error(model + ': ' + msg);
-      }
+      if (!res.ok) throw new Error(model + ': ' + ((data.error && data.error.message) || ('HTTP ' + res.status)));
       return data.candidates[0].content.parts.map(p => p.text || '').join('');
     } catch (e) { lastErr = e; }
   }
   throw lastErr || new Error('Gemini no respondió');
 }
 
-async function askGroqVision(prompt) {
+async function askGroq(prompt, withImage) {
   const key = localStorage.getItem('cupido_groq');
-  if (!key || !imageData) throw new Error('sin clave Groq o sin imagen');
+  if (!key) throw new Error('sin clave Groq');
+  const content = withImage && imageData
+    ? [{ type: 'text', text: prompt }, { type: 'image_url', image_url: { url: 'data:' + imageData.mime + ';base64,' + imageData.base64 } }]
+    : prompt;
   const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
     body: JSON.stringify({
-      model: 'qwen/qwen3.8-27b',
-      messages: [{ role: 'user', content: [
-        { type: 'text', text: prompt },
-        { type: 'image_url', image_url: { url: 'data:' + imageData.mime + ';base64,' + imageData.base64 } }
-      ]}],
+      model: withImage ? 'qwen/qwen3.8-27b' : 'openai/gpt-oss-120b',
+      messages: [{ role: 'user', content }],
       temperature: 0.9
     })
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error('Groq visión: ' + ((data.error && data.error.message) || res.status));
+  if (!res.ok) throw new Error('Groq: ' + ((data.error && data.error.message) || res.status));
   return data.choices[0].message.content;
 }
 
-async function askGroq(prompt) {
-  const key = localStorage.getItem('cupido_groq');
-  if (!key) throw new Error('sin clave Groq');
-  const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
-    body: JSON.stringify({
-      model: 'openai/gpt-oss-120b',
-      messages: [{ role: 'user', content: prompt }],
-      temperature: 0.9
-    })
-  });
-  if (!res.ok) throw new Error('Groq ' + res.status);
-  const data = await res.json();
-  return data.choices[0].message.content;
-}
-
-$('goBtn').onclick = async () => {
+async function generate() {
   const contextText = $('context').value.trim();
   if (!imageData && !contextText) { $('status').textContent = 'Sube una captura o escribe el contexto primero 😉'; return; }
   if (!localStorage.getItem('cupido_gemini') && !localStorage.getItem('cupido_groq')) {
     $('keysBox').open = true;
+    $('keysBox').scrollIntoView({ behavior: 'smooth' });
     $('status').textContent = 'Primero pega tus claves gratis arriba 🔑';
     return;
   }
   $('goBtn').disabled = true;
+  $('againBtn').disabled = true;
   $('results').innerHTML = '';
-  $('status').textContent = 'Pensando la respuesta perfecta… 💭';
+  $('status').innerHTML = '<span class="spin">🏹</span> Apuntando la flecha perfecta…';
   const prompt = buildPrompt(contextText, !!imageData);
   let text = null, used = '';
   try {
-    // Con captura manda Gemini (lee imágenes); sin captura, Groq primero (más cuota gratis)
     if (imageData) {
       try { text = await askGemini(prompt); used = 'Gemini'; }
-      catch (e) { text = await askGroqVision(prompt); used = 'Groq'; }
+      catch (e) { text = await askGroq(prompt, true); used = 'Groq'; }
     } else {
-      try { text = await askGroq(prompt); used = 'Groq'; }
+      try { text = await askGroq(prompt, false); used = 'Groq'; }
       catch (e) { text = await askGemini(prompt); used = 'Gemini'; }
     }
   } catch (e) {
     $('status').textContent = 'Algo falló: ' + e.message + ' — revisa tus claves o espera un minuto, la cuota gratis tiene límite por minuto/día.';
     $('goBtn').disabled = false;
+    $('againBtn').disabled = false;
     return;
   }
-  const lines = text.split('\n').map(s => s.replace(/^\s*\d+[\.\)]\s*/, '').trim()).filter(Boolean).slice(0, 3);
+  const lines = text.split('\n')
+    .map(s => s.replace(/^\s*\d+[\.\)]\s*/, '').replace(/^["“]|["”]$/g, '').trim())
+    .filter(Boolean).slice(0, 3);
+  if (!lines.length) {
+    $('status').textContent = 'La IA no devolvió opciones. Intenta otra vez.';
+    $('goBtn').disabled = false;
+    $('againBtn').disabled = false;
+    return;
+  }
   $('status').textContent = 'Listo, vía ' + used + ' ✔ Toca Copiar y pégala en el chat:';
-  $('results').innerHTML = lines.map(l =>
-    '<div class="reply"><p></p><button>Copiar</button></div>').join('');
+  $('results').innerHTML = lines.map(() =>
+    '<div class="reply"><p></p><div class="row"><button class="copy">Copiar</button><button class="fav">⭐ Favorita</button></div></div>').join('');
   document.querySelectorAll('.reply').forEach((div, i) => {
     div.querySelector('p').textContent = lines[i];
-    div.querySelector('button').onclick = async ev => {
-      try { await navigator.clipboard.writeText(lines[i]); ev.target.textContent = '¡Copiada! ✔'; }
-      catch (e) { ev.target.textContent = 'Cópiala a mano'; }
-      setTimeout(() => ev.target.textContent = 'Copiar', 2000);
+    const copyBtn = div.querySelector('.copy');
+    copyBtn.onclick = async () => {
+      try { await navigator.clipboard.writeText(lines[i]); copyBtn.textContent = '¡Copiada! ✔'; }
+      catch (e) { copyBtn.textContent = 'Cópiala a mano'; }
+      setTimeout(() => copyBtn.textContent = 'Copiar', 2000);
+    };
+    const favBtn = div.querySelector('.fav');
+    favBtn.onclick = () => {
+      saveFavorite(lines[i]);
+      favBtn.textContent = '⭐ Guardada';
+      setTimeout(() => favBtn.textContent = '⭐ Favorita', 2000);
     };
   });
+  $('againBtn').style.display = 'block';
   $('goBtn').disabled = false;
+  $('againBtn').disabled = false;
+}
+$('goBtn').onclick = generate;
+$('againBtn').onclick = generate;
+
+function saveFavorite(text) {
+  const favs = JSON.parse(localStorage.getItem('flecha_favs') || '[]');
+  if (!favs.includes(text)) favs.unshift(text);
+  localStorage.setItem('flecha_favs', JSON.stringify(favs.slice(0, 30)));
+  renderHistory();
+}
+function renderHistory() {
+  const favs = JSON.parse(localStorage.getItem('flecha_favs') || '[]');
+  $('histCard').style.display = favs.length ? 'block' : 'none';
+  $('history').innerHTML = favs.map(() => '<div class="hist-item"></div>').join('');
+  document.querySelectorAll('.hist-item').forEach((div, i) => { div.textContent = '⭐ ' + favs[i]; });
+}
+$('clearHist').onclick = () => { localStorage.removeItem('flecha_favs'); renderHistory(); };
+
+$('shareBtn').onclick = async () => {
+  const shareData = { title: 'Flecha Cupido 🏹💘', text: 'La flecha perfecta para cada mensaje. Respuestas para ligar con IA, gratis:', url: location.href };
+  if (navigator.share) { try { await navigator.share(shareData); } catch (e) {} }
+  else {
+    try { await navigator.clipboard.writeText(shareData.text + ' ' + shareData.url); $('status').textContent = 'Link copiado ✔ Compártelo donde quieras.'; }
+    catch (e) { $('status').textContent = shareData.url; }
+  }
 };
+
+let deferredInstall = null;
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  deferredInstall = e;
+  $('installBtn').style.display = 'block';
+});
+$('installBtn').onclick = async () => {
+  if (!deferredInstall) return;
+  deferredInstall.prompt();
+  await deferredInstall.userChoice;
+  deferredInstall = null;
+  $('installBtn').style.display = 'none';
+};
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 </script>
 </body>
 </html>
