@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 80,
-    "movimiento": 47,
-    "tonos_llamada": 76,
-    "notificaciones": 60
+    "fondos": 82,
+    "movimiento": 48,
+    "tonos_llamada": 78,
+    "notificaciones": 62
   },
   "items": [
     {
@@ -208,6 +208,15 @@
       "tamano_bytes": 829717
     },
     {
+      "id": "fondo-animales-14-ciervo-bosque-nevado",
+      "nombre": "Ciervo en el bosque nevado al amanecer",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-14-ciervo-bosque-nevado.jpg",
+      "miniatura": "assets/fondos/animales-14-ciervo-bosque-nevado.jpg",
+      "tamano_bytes": 464847
+    },
+    {
       "id": "fondo-animales-13-cisne-lago",
       "nombre": "Cisne blanco en el lago al amanecer",
       "categoria": "Animales",
@@ -224,6 +233,15 @@
       "url": "assets/fondos/futurista-1-ciudad.jpg",
       "miniatura": "assets/fondos/futurista-1-ciudad.jpg",
       "tamano_bytes": 736915
+    },
+    {
+      "id": "fondo-neon-4-ciudad-lluvia",
+      "nombre": "Ciudad neón bajo la lluvia",
+      "categoria": "Neón",
+      "tipo": "fondo",
+      "url": "assets/fondos/neon-4-ciudad-lluvia.jpg",
+      "miniatura": "assets/fondos/neon-4-ciudad-lluvia.jpg",
+      "tamano_bytes": 560077
     },
     {
       "id": "fondo-espacio-4-cohete",
@@ -960,6 +978,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-libelulas-lago-atardecer",
+      "nombre": "Libélulas sobre el lago al atardecer",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/libelulas-lago-atardecer.mp4",
+      "miniatura": "assets/movimiento/libelulas-lago-atardecer.jpg",
+      "tamano_bytes": 6618908,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-lluvia-ventana-atardecer",
       "nombre": "Lluvia en la ventana al atardecer",
       "categoria": "Naturaleza",
@@ -1380,6 +1408,16 @@
       "duracion_seg": 20.0
     },
     {
+      "id": "tono-relajante-15-brisa-de-la-sierra",
+      "nombre": "Brisa de la sierra",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-15-brisa-de-la-sierra.mp3",
+      "miniatura": null,
+      "tamano_bytes": 354891,
+      "duracion_seg": 22.1
+    },
+    {
       "id": "tono-relajante-14-brisa-del-bosque",
       "nombre": "Brisa del bosque",
       "categoria": "Relajante",
@@ -1688,6 +1726,16 @@
       "miniatura": null,
       "tamano_bytes": 257088,
       "duracion_seg": 16.0
+    },
+    {
+      "id": "tono-electronica-24-pulso-de-cristal",
+      "nombre": "Pulso de cristal",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-24-pulso-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 353219,
+      "duracion_seg": 22.0
     },
     {
       "id": "tono-electronica-16-pulso-de-medianoche",
@@ -2040,6 +2088,16 @@
       "duracion_seg": 3.5
     },
     {
+      "id": "notif-notificaciones-62-brillo-de-rocio",
+      "nombre": "Brillo de rocío",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-62-brillo-de-rocio.mp3",
+      "miniatura": null,
+      "tamano_bytes": 68171,
+      "duracion_seg": 4.2
+    },
+    {
       "id": "notif-notificaciones-52-brillo-navideno",
       "nombre": "Brillo navideño",
       "categoria": "Notificaciones",
@@ -2298,6 +2356,16 @@
       "miniatura": null,
       "tamano_bytes": 65245,
       "duracion_seg": 4.0
+    },
+    {
+      "id": "notif-notificaciones-61-eco-de-cristal",
+      "nombre": "Eco de cristal",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-61-eco-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 61902,
+      "duracion_seg": 3.8
     },
     {
       "id": "notif-notificaciones-58-eco-de-estrella",
