@@ -7,11 +7,11 @@
 <meta name="description" content="Tu coach para ligar por chat. Sube la captura, elige el tono y copia la respuesta ideal. Gratis.">
 <meta name="theme-color" content="#ff2e4d">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon-192-v2.png">
-<link rel="apple-touch-icon" href="icon-192-v2.png">
+<link rel="icon" href="icon-192-v3.png">
+<link rel="apple-touch-icon" href="icon-192-v3.png">
 <meta property="og:title" content="Coach Cupido 🏹💘">
 <meta property="og:description" content="Tu coach para ligar por chat. Respuestas para ligar con IA, gratis.">
-<meta property="og:image" content="icon-512-v2.png">
+<meta property="og:image" content="icon-512-v3.png">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #17181c; color: #f5f5f7; min-height: 100vh; padding: 16px 16px 40px; }
@@ -61,14 +61,20 @@
   .chatrow { display: flex; gap: 8px; margin-top: 12px; }
   .chatrow input { flex: 1; background: #23252c; border: 1px solid #3d3f47; border-radius: 12px; color: #f5f5f7; padding: 13px; font-size: 1rem; }
   .chatrow button { background: linear-gradient(90deg,#ff2e4d,#ff6a3d); color: #fff; border: 0; border-radius: 12px; padding: 0 18px; font-weight: 800; cursor: pointer; }
-  .chatrow button#chatPick { background: #2a2c33; border: 1px solid #3d3f47; padding: 0 14px; font-size: 1.15rem; }
+  .chatrow button#chatPick, .chatrow button#chatMic { background: #2a2c33; border: 1px solid #3d3f47; padding: 0 14px; font-size: 1.15rem; }
+  .chatrow button#chatMic.listening { background: #ff2e4d; border-color: transparent; animation: pop .6s ease infinite alternate; }
+  .copyrow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .copybtn { background: #ff2e4d; color: #fff; border: 0; border-radius: 9px; padding: 8px 14px; font-weight: 700; cursor: pointer; font-size: .9rem; }
+  .copybtn:active { transform: scale(.96); }
+  .clear-chat { display: block; margin: 10px 0 0 auto; background: none; border: 0; color: #8b8f99; font-size: .82rem; cursor: pointer; padding: 4px 2px; }
+  .clear-chat:active { color: #ff7086; }
   .msg img { max-width: 200px; max-height: 260px; border-radius: 10px; display: block; margin-bottom: 6px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <img src="icon-192-v2.png" alt="Coach Cupido">
+    <img src="icon-192-v3.png" alt="Coach Cupido">
     <h1>Coach Cupido</h1>
     <p>Tu coach para ligar por chat 🏹💘</p>
     <span class="badge">✨ Gratis · Sin registro · Hecho en México 🇲🇽</span>
@@ -119,8 +125,10 @@
       <button id="chatPick" type="button" title="Subir captura" aria-label="Subir captura">📸</button>
       <input type="file" id="chatFile" accept="image/*" hidden>
       <input id="chatInput" type="text" placeholder="Cuéntame tu situación…" autocomplete="off">
+      <button id="chatMic" type="button" title="Dictar por voz" aria-label="Dictar por voz">🎤</button>
       <button id="chatSend">Enviar</button>
     </div>
+    <button id="clearChat" class="clear-chat" type="button">🗑️ Borrar plática</button>
     <p class="hint">El coach usa tus mismas claves gratis. Sube la captura con 📸, dile qué quieres y te da consejo + respuestas listas para copiar. 🏹</p>
   </div>
 
@@ -147,14 +155,94 @@ let tone = document.querySelector('#tones .tone.active').dataset.tone;
 let imageData = null;
 
 // ---- Coach de plática (chat de consejos) ----
-const coachHistory = [];
-function pintarMsg(texto, quien) {
+const SALUDO_COACH = '¡Qué onda! 🏹 Soy tu coach Cupido. Cuéntame tu situación o súbeme la captura con 📸 y te digo qué responderle.';
+let coachHistory = [];
+let mensajesVisibles = []; // solo texto visible {texto, quien}; nunca imágenes
+
+function guardarChat() {
+  try {
+    localStorage.setItem('coach_chat', JSON.stringify({
+      history: coachHistory.slice(-60),
+      visibles: mensajesVisibles.slice(-60)
+    }));
+  } catch (e) {}
+}
+function pintarMsg(texto, quien, persistir) {
   const div = document.createElement('div');
   div.className = 'msg ' + quien;
   div.textContent = texto;
   $('chatbox').appendChild(div);
   $('chatbox').scrollTop = $('chatbox').scrollHeight;
+  if (persistir) {
+    mensajesVisibles.push({ texto, quien });
+    guardarChat();
+  }
   return div;
+}
+
+// Detecta las respuestas listas para copiar en un mensaje del coach:
+// líneas numeradas (1. 2. 3.) o textos entre comillas. Máx. 3.
+function detectarRespuestas(texto) {
+  const limpiar = t => t.replace(/\*\*/g, '').trim()
+    .replace(/^["“”«']+|["“”»']+$/g, '').trim();
+  const numeradas = [];
+  for (const linea of texto.split('\n')) {
+    const m = linea.match(/^\s*(?:\*\*)?[1-9]\s*[.)\-:]\s*(.+)$/);
+    if (m) {
+      const r = limpiar(m[1]);
+      if (r.length >= 8) numeradas.push(r);
+    }
+  }
+  if (numeradas.length) return numeradas.slice(0, 3);
+  const entreComillas = [];
+  const re = /["“«]([^"”»]{8,})["”»]/g;
+  let m;
+  while ((m = re.exec(texto)) !== null) {
+    const r = limpiar(m[1]);
+    if (r.length >= 8 && !entreComillas.includes(r)) entreComillas.push(r);
+  }
+  return entreComillas.slice(0, 3);
+}
+async function copiarTexto(texto, btn) {
+  try { await navigator.clipboard.writeText(texto); }
+  catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = texto; document.body.appendChild(ta);
+    ta.select(); document.execCommand('copy'); ta.remove();
+  }
+  const antes = btn.textContent;
+  btn.textContent = '✔ Copiado';
+  setTimeout(() => { btn.textContent = antes; }, 1500);
+}
+function agregarBotonesCopiar(div, texto) {
+  const respuestas = detectarRespuestas(texto);
+  if (!respuestas.length) return;
+  const fila = document.createElement('div');
+  fila.className = 'copyrow';
+  respuestas.forEach((r, i) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'copybtn';
+    btn.textContent = '📋 Copiar ' + (i + 1);
+    btn.onclick = () => copiarTexto(r, btn);
+    fila.appendChild(btn);
+  });
+  div.appendChild(fila);
+  $('chatbox').scrollTop = $('chatbox').scrollHeight;
+}
+
+function restaurarChat() {
+  pintarMsg(SALUDO_COACH, 'coach');
+  try {
+    const guardado = JSON.parse(localStorage.getItem('coach_chat') || 'null');
+    if (!guardado) return;
+    coachHistory = Array.isArray(guardado.history) ? guardado.history : [];
+    mensajesVisibles = Array.isArray(guardado.visibles) ? guardado.visibles : [];
+    for (const m of mensajesVisibles) {
+      const div = pintarMsg(m.texto, m.quien === 'yo' ? 'yo' : 'coach');
+      if (m.quien !== 'yo') agregarBotonesCopiar(div, m.texto);
+    }
+  } catch (e) { coachHistory = []; mensajesVisibles = []; }
 }
 async function coachResponder(textoUsuario) {
   if (imageData) {
@@ -198,18 +286,23 @@ async function enviarAlCoach(texto) {
     $('keysBox').open = true; $('keysBox').scrollIntoView({ behavior: 'smooth' });
     return;
   }
-  if (texto) pintarMsg(texto, 'yo');
+  if (texto) pintarMsg(texto, 'yo', true);
   coachHistory.push({ role: 'user', content: (conImagen ? '[Subió una captura de la conversación] ' : '') + (texto || '¿Qué le respondo?') });
+  guardarChat();
   const pensando = pintarMsg(conImagen ? '🏹 Leyendo tu captura…' : '🏹 Pensando…', 'coach');
   $('chatSend').disabled = true;
   try {
     const respuesta = await coachResponder(texto);
     pensando.textContent = respuesta;
+    agregarBotonesCopiar(pensando, respuesta);
     coachHistory.push({ role: 'assistant', content: respuesta });
+    mensajesVisibles.push({ texto: respuesta, quien: 'coach' });
+    guardarChat();
     if (conImagen) { imageData = null; $('chatFile').value = ''; }
   } catch (e) {
     pensando.textContent = 'No pude responder ahorita (' + e.message + '). Revisa tus claves o inténtalo de nuevo.';
     coachHistory.pop();
+    guardarChat();
   }
   $('chatSend').disabled = false;
   $('chatbox').scrollTop = $('chatbox').scrollHeight;
@@ -251,7 +344,46 @@ $('chatFile').onchange = () => {
 $('chatSend').onclick = () => { const t = $('chatInput').value.trim(); $('chatInput').value = ''; enviarAlCoach(t); };
 $('chatInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('chatSend').click(); });
 document.querySelectorAll('.etapa').forEach(b => b.onclick = () => enviarAlCoach(b.dataset.inicio));
-pintarMsg('¡Qué onda! 🏹 Soy tu coach Cupido. Cuéntame tu situación o súbeme la captura con 📸 y te digo qué responderle.', 'coach');
+restaurarChat();
+
+$('clearChat').onclick = () => {
+  localStorage.removeItem('coach_chat');
+  coachHistory = [];
+  mensajesVisibles = [];
+  imageData = null;
+  $('chatFile').value = '';
+  $('chatbox').innerHTML = '';
+  pintarMsg(SALUDO_COACH, 'coach');
+};
+
+// ---- Entrada por voz (dictado, no envía solo) ----
+const ReconocimientoVoz = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (!ReconocimientoVoz) {
+  $('chatMic').style.display = 'none';
+} else {
+  const reconocimiento = new ReconocimientoVoz();
+  reconocimiento.lang = 'es-MX';
+  reconocimiento.interimResults = true;
+  reconocimiento.continuous = false;
+  let escuchando = false;
+  let textoPrevio = '';
+  reconocimiento.onresult = e => {
+    let dictado = '';
+    for (const resultado of e.results) dictado += resultado[0].transcript;
+    $('chatInput').value = (textoPrevio ? textoPrevio + ' ' : '') + dictado;
+  };
+  reconocimiento.onend = () => { escuchando = false; $('chatMic').classList.remove('listening'); };
+  reconocimiento.onerror = () => { escuchando = false; $('chatMic').classList.remove('listening'); };
+  $('chatMic').onclick = () => {
+    if (escuchando) { reconocimiento.stop(); return; }
+    textoPrevio = $('chatInput').value.trim();
+    try {
+      reconocimiento.start();
+      escuchando = true;
+      $('chatMic').classList.add('listening');
+    } catch (e) {}
+  };
+}
 
 $('geminiKey').value = localStorage.getItem('cupido_gemini') || '';
 $('groqKey').value = localStorage.getItem('cupido_groq') || '';

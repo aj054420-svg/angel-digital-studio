@@ -1,5 +1,5 @@
-const CACHE = 'flecha-cupido-v2';
-const ASSETS = ['./', './index.html', './manifest.json', './icon-192-v2.png', './icon-512-v2.png'];
+const CACHE = 'coach-cupido-v3';
+const ASSETS = ['./', './index.html', './manifest.json', './icon-192-v3.png', './icon-512-v3.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
