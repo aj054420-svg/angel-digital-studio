@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Flecha Cupido — Respuestas para ligar con IA</title>
-<meta name="description" content="La flecha perfecta para cada mensaje. Sube la captura, elige el tono y copia la respuesta ideal. Gratis.">
+<title>Coach Cupido — Respuestas para ligar con IA</title>
+<meta name="description" content="Tu coach para ligar por chat. Sube la captura, elige el tono y copia la respuesta ideal. Gratis.">
 <meta name="theme-color" content="#ff2e4d">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192-v2.png">
 <link rel="apple-touch-icon" href="icon-192-v2.png">
-<meta property="og:title" content="Flecha Cupido 🏹💘">
-<meta property="og:description" content="La flecha perfecta para cada mensaje. Respuestas para ligar con IA, gratis.">
+<meta property="og:title" content="Coach Cupido 🏹💘">
+<meta property="og:description" content="Tu coach para ligar por chat. Respuestas para ligar con IA, gratis.">
 <meta property="og:image" content="icon-512-v2.png">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
@@ -68,9 +68,9 @@
 <body>
 <div class="wrap">
   <header>
-    <img src="icon-192-v2.png" alt="Flecha Cupido">
-    <h1>Flecha Cupido</h1>
-    <p>La flecha perfecta para cada mensaje 🏹💘</p>
+    <img src="icon-192-v2.png" alt="Coach Cupido">
+    <h1>Coach Cupido</h1>
+    <p>Tu coach para ligar por chat 🏹💘</p>
     <span class="badge">✨ Gratis · Sin registro · Hecho en México 🇲🇽</span>
     <div class="steps">
       <div class="step"><b>📸</b>Sube la captura al chat</div>
@@ -82,7 +82,7 @@
   <div class="card">
     <details id="keysBox">
       <summary>🔑 Tus claves gratis (se guardan solo en tu celular)</summary>
-      <p class="hint">Flecha Cupido usa tu propia IA gratis, por eso no cobra suscripción como otras apps. Solo necesitas pegar tus dos claves una vez:</p>
+      <p class="hint">Coach Cupido usa tu propia IA gratis, por eso no cobra suscripción como otras apps. Solo necesitas pegar tus dos claves una vez:</p>
       <label>1. Clave de Gemini (lee capturas) — créala gratis en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a></label>
       <input type="password" id="geminiKey" placeholder="Pega aquí tu clave de Gemini" autocomplete="off">
       <label>2. Clave de Groq (respuestas rápidas) — créala gratis en <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a></label>
@@ -130,11 +130,11 @@
     <button class="btn btn2" id="clearHist">Borrar favoritas</button>
   </div>
 
-  <button class="btn btn2" id="shareBtn">📤 Compartir Flecha Cupido</button>
+  <button class="btn btn2" id="shareBtn">📤 Compartir Coach Cupido</button>
   <button class="btn btn2" id="installBtn" style="display:none">📲 Instalar como app</button>
 
   <footer>
-    Flecha Cupido 🏹💘 · Tus claves y favoritas viven solo en tu celular.<br>
+    Coach Cupido 🏹💘 · Tus claves y favoritas viven solo en tu celular.<br>
     Úsala con respeto: la mejor flecha es la que la otra persona quiere recibir.
   </footer>
 </div>
@@ -159,7 +159,7 @@ function pintarMsg(texto, quien) {
 async function coachResponder(textoUsuario) {
   if (imageData) {
     const historial = coachHistory.slice(-6).map(m => (m.role === 'user' ? 'Usuario: ' : 'Coach: ') + m.content).join('\n');
-    const prompt = 'Eres el coach Cupido de Flecha Cupido: un amigo mexicano experto en ligar por mensajes, directo, con humor y sin sermones. ' +
+    const prompt = 'Eres el coach Cupido de Coach Cupido: un amigo mexicano experto en ligar por mensajes, directo, con humor y sin sermones. ' +
       'Te paso una captura de una conversación. Lee quién dijo qué: los mensajes de un lado (normalmente la derecha, en color) son del USUARIO, y los del otro lado son de ELLA. Identifica bien quién es quién antes de responder. ' +
       'REGLA CLAVE: NUNCA respondas la pregunta del usuario como si fueras ella. Tú escribes el SIGUIENTE mensaje del usuario, el que él va a enviar. ' +
       'Ejemplo: si él le preguntó "¿cuál es el secreto?" y ella contestó cortante "¿de qué o qué?", su siguiente mensaje aclara o completa SU pregunta coqueteando (ej. "El secreto de cómo le haces para verte tan bien en tus fotos 😏 ¿es filtro o así eres en persona?"), NO responde "pues el secreto es..." como si él fuera ella. ' +
@@ -174,7 +174,7 @@ async function coachResponder(textoUsuario) {
     try { return (await askGemini(prompt)).trim(); }
     catch (e) { return (await askGroq(prompt, true)).trim(); }
   }
-  const sistema = 'Eres el coach Cupido de Flecha Cupido: un amigo mexicano con experiencia ligando por chat, directo, con humor y sin sermones. El usuario te cuenta su situación y tú le das consejos prácticos y concretos según lo que vaya diciendo, en español mexicano natural. Reglas: respuestas cortas (máximo 5 renglones o 3 puntos breves), siempre con un ejemplo de mensaje listo para copiar cuando aplique, en tono ' + tone + ', termina con una pregunta corta para seguir la plática contigo y afinar el consejo. Nada vulgar ni irrespetuoso; si ella dijo que no o tiene novio, aconseja respetar y soltar con clase. No inventes datos de la chica que el usuario no te haya dado.';
+  const sistema = 'Eres el coach Cupido de Coach Cupido: un amigo mexicano con experiencia ligando por chat, directo, con humor y sin sermones. El usuario te cuenta su situación y tú le das consejos prácticos y concretos según lo que vaya diciendo, en español mexicano natural. Reglas: respuestas cortas (máximo 5 renglones o 3 puntos breves), siempre con un ejemplo de mensaje listo para copiar cuando aplique, en tono ' + tone + ', termina con una pregunta corta para seguir la plática contigo y afinar el consejo. Nada vulgar ni irrespetuoso; si ella dijo que no o tiene novio, aconseja respetar y soltar con clase. No inventes datos de la chica que el usuario no te haya dado.';
   const key = localStorage.getItem('cupido_groq');
   if (key) {
     const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
@@ -338,7 +338,7 @@ function renderHistory() {
 $('clearHist').onclick = () => { localStorage.removeItem('flecha_favs'); renderHistory(); };
 
 $('shareBtn').onclick = async () => {
-  const shareData = { title: 'Flecha Cupido 🏹💘', text: 'La flecha perfecta para cada mensaje. Respuestas para ligar con IA, gratis:', url: location.href };
+  const shareData = { title: 'Coach Cupido 🏹💘', text: 'Tu coach para ligar por chat. Respuestas para ligar con IA, gratis:', url: location.href };
   if (navigator.share) { try { await navigator.share(shareData); } catch (e) {} }
   else {
     try { await navigator.clipboard.writeText(shareData.text + ' ' + shareData.url); pintarMsg('Link copiado ✔ Compártelo donde quieras.', 'coach'); }
