@@ -192,11 +192,16 @@ $('clearImg').onclick = () => {
 function buildPrompt(contextText, fromImage) {
   return 'Eres un experto en ligar por mensajes en México, con humor mexicano natural, nada de frases traducidas ni cursis de España. ' +
     (fromImage
-      ? 'Te paso una captura de una conversación. Lee quién dijo qué: los mensajes de la derecha (azules) son míos, los de la izquierda son de la otra persona. Responde al último mensaje de la otra persona. '
-      : 'Te paso el contexto de una conversación. ') +
+      ? 'Te paso una captura de una conversación. Lee quién dijo qué: los mensajes de la derecha (azules) son MÍOS, los de la izquierda son de la otra persona. '
+      : 'Te paso el contexto de una conversación entre yo y otra persona. ') +
+    'REGLA CLAVE: tú escribes MI siguiente mensaje, el que yo voy a enviar. Nunca respondas mis propias preguntas como si fueras la otra persona. ' +
+    'Ejemplo: si yo le pregunté "¿cuál es el secreto?" y ella contestó "¿de qué o qué?", mi siguiente mensaje aclara o completa MI pregunta con coqueteo (ej. "el secreto de cómo le haces para verte tan bien en tus fotos 😏"), NO responde "pues el secreto es..." como si yo fuera ella. ' +
+    'Antes de escribir, analiza: qué dije yo, qué contestó ella, y qué me toca decir a MÍ ahora para avanzar la conversación. ' +
     (contextText ? 'Contexto extra que te doy: "' + contextText + '". ' : '') +
     'Dame exactamente 3 respuestas listas para enviar, en tono ' + tone + '. ' +
-    'Cada respuesta corta (1 o 2 líneas, como se escribe en Messenger/WhatsApp), natural, segura y que deje la conversación abierta. ' +
+    'Cada respuesta corta (1 o 2 líneas, como se escribe en Messenger/WhatsApp), natural y segura. ' +
+    'No inventes datos que no estén en la conversación (risas, fotos o hechos que no pasaron). ' +
+    'Cierra cada respuesta con un gancho o pregunta ligera para que ella siga contestando. ' +
     'Nada vulgar ni irrespetuoso. Máximo un emoji por respuesta. ' +
     'Responde SOLO con las 3 opciones, una por línea, numeradas 1. 2. 3. Sin explicaciones ni comillas.';
 }
