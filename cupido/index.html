@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Flecha Cupido — Respuestas para ligar con IA</title>
 <meta name="description" content="La flecha perfecta para cada mensaje. Sube la captura, elige el tono y copia la respuesta ideal. Gratis.">
-<meta name="theme-color" content="#b45eff">
+<meta name="theme-color" content="#ff2e4d">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -14,46 +14,46 @@
 <meta property="og:image" content="icon-512.png">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #14101d; color: #f3eefc; min-height: 100vh; padding: 16px 16px 40px; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #17181c; color: #f5f5f7; min-height: 100vh; padding: 16px 16px 40px; }
   .wrap { max-width: 560px; margin: 0 auto; }
   header { text-align: center; padding: 14px 0 6px; }
-  header img { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 8px 30px rgba(255,94,138,.35); }
-  header h1 { font-size: 2.1rem; margin-top: 10px; background: linear-gradient(90deg,#ff5e8a,#b45eff); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  header p { color: #b9aed6; font-size: .98rem; margin-top: 4px; }
-  .badge { display: inline-block; margin-top: 10px; background: #241c3d; border: 1px solid #4a3a7a; color: #d9cfff; padding: 5px 12px; border-radius: 999px; font-size: .82rem; }
-  .card { background: #1e1830; border: 1px solid #332a52; border-radius: 18px; padding: 16px; margin-top: 14px; }
-  .card h2 { font-size: 1rem; margin-bottom: 10px; color: #e6dcff; }
-  textarea, input[type=password] { width: 100%; background: #14101d; border: 1px solid #3a2f5e; border-radius: 12px; color: #f3eefc; padding: 12px; font-size: 1rem; font-family: inherit; }
+  header img { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 8px 30px rgba(255,46,77,.45); }
+  header h1 { font-size: 2.1rem; margin-top: 10px; background: linear-gradient(90deg,#ff2e4d,#ff6a3d); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  header p { color: #a7abb6; font-size: .98rem; margin-top: 4px; }
+  .badge { display: inline-block; margin-top: 10px; background: #23252c; border: 1px solid #3d3f47; color: #e8e9ec; padding: 5px 12px; border-radius: 999px; font-size: .82rem; }
+  .card { background: #202228; border: 1px solid #34363f; border-radius: 18px; padding: 16px; margin-top: 14px; }
+  .card h2 { font-size: 1rem; margin-bottom: 10px; color: #ffffff; }
+  textarea, input[type=password] { width: 100%; background: #17181c; border: 1px solid #3d3f47; border-radius: 12px; color: #f5f5f7; padding: 12px; font-size: 1rem; font-family: inherit; }
   textarea { min-height: 88px; resize: vertical; }
-  label { display: block; font-size: .85rem; color: #b9aed6; margin: 12px 0 5px; }
-  label a { color: #ff8fb0; }
+  label { display: block; font-size: .85rem; color: #a7abb6; margin: 12px 0 5px; }
+  label a { color: #ff7086; }
   .tones { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tone { border: 1px solid #4a3a7a; background: #241c3d; color: #d9cfff; padding: 10px 15px; border-radius: 999px; font-size: .95rem; cursor: pointer; transition: transform .08s; }
+  .tone { border: 1px solid #3d3f47; background: #23252c; color: #e8e9ec; padding: 10px 15px; border-radius: 999px; font-size: .95rem; cursor: pointer; transition: transform .08s; }
   .tone:active { transform: scale(.95); }
-  .tone.active { background: linear-gradient(90deg,#ff5e8a,#b45eff); color: #fff; border-color: transparent; font-weight: 700; }
-  .btn { width: 100%; border: 0; border-radius: 14px; padding: 16px; font-size: 1.08rem; font-weight: 800; cursor: pointer; margin-top: 14px; background: linear-gradient(90deg,#ff5e8a,#b45eff); color: #fff; box-shadow: 0 6px 24px rgba(180,94,255,.35); }
+  .tone.active { background: linear-gradient(90deg,#ff2e4d,#ff6a3d); color: #fff; border-color: transparent; font-weight: 700; }
+  .btn { width: 100%; border: 0; border-radius: 14px; padding: 16px; font-size: 1.08rem; font-weight: 800; cursor: pointer; margin-top: 14px; background: linear-gradient(90deg,#ff2e4d,#ff6a3d); color: #fff; box-shadow: 0 6px 24px rgba(255,46,77,.4); }
   .btn:active { transform: scale(.98); }
   .btn:disabled { opacity: .55; box-shadow: none; }
-  .btn2 { background: #2a2147; color: #d9cfff; border: 1px solid #4a3a7a; font-weight: 700; box-shadow: none; }
+  .btn2 { background: #2a2c33; color: #e8e9ec; border: 1px solid #3d3f47; font-weight: 700; box-shadow: none; }
   #preview { max-width: 100%; border-radius: 14px; margin-top: 12px; display: none; }
-  .reply { background: #241c3d; border: 1px solid #3a2f5e; border-radius: 14px; padding: 14px; margin-top: 10px; animation: pop .25s ease; }
+  .reply { background: #23252c; border: 1px solid #3d3f47; border-radius: 14px; padding: 14px; margin-top: 10px; animation: pop .25s ease; }
   @keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   .reply p { font-size: 1.05rem; line-height: 1.45; }
   .reply .row { display: flex; gap: 8px; margin-top: 10px; }
-  .reply button { background: #ff5e8a; color: #fff; border: 0; border-radius: 9px; padding: 9px 16px; font-weight: 700; cursor: pointer; font-size: .95rem; }
-  .reply button.fav { background: #2a2147; border: 1px solid #4a3a7a; }
-  .hint { font-size: .84rem; color: #9a8fc0; margin-top: 9px; line-height: 1.5; }
-  .hint a { color: #ff8fb0; }
-  #status { text-align: center; color: #cbbfff; margin-top: 13px; font-size: .95rem; min-height: 1.25em; line-height: 1.45; }
-  details summary { cursor: pointer; color: #d9cfff; font-weight: 700; }
+  .reply button { background: #ff2e4d; color: #fff; border: 0; border-radius: 9px; padding: 9px 16px; font-weight: 700; cursor: pointer; font-size: .95rem; }
+  .reply button.fav { background: #2a2c33; border: 1px solid #3d3f47; }
+  .hint { font-size: .84rem; color: #8b8f99; margin-top: 9px; line-height: 1.5; }
+  .hint a { color: #ff7086; }
+  #status { text-align: center; color: #ffb3be; margin-top: 13px; font-size: .95rem; min-height: 1.25em; line-height: 1.45; }
+  details summary { cursor: pointer; color: #e8e9ec; font-weight: 700; }
   .ok { color: #7be495; }
-  .hist-item { border-top: 1px solid #332a52; padding: 10px 0; font-size: .95rem; line-height: 1.45; }
+  .hist-item { border-top: 1px solid #34363f; padding: 10px 0; font-size: .95rem; line-height: 1.45; }
   .hist-item:first-of-type { border-top: 0; }
-  .hist-item small { color: #9a8fc0; display: block; margin-bottom: 3px; }
+  .hist-item small { color: #8b8f99; display: block; margin-bottom: 3px; }
   .steps { display: flex; gap: 8px; margin-top: 12px; }
-  .step { flex: 1; background: #1e1830; border: 1px solid #332a52; border-radius: 14px; padding: 12px 8px; text-align: center; font-size: .82rem; color: #b9aed6; line-height: 1.4; }
+  .step { flex: 1; background: #202228; border: 1px solid #34363f; border-radius: 14px; padding: 12px 8px; text-align: center; font-size: .82rem; color: #a7abb6; line-height: 1.4; }
   .step b { display: block; font-size: 1.3rem; margin-bottom: 4px; }
-  footer { text-align: center; margin-top: 22px; color: #9a8fc0; font-size: .84rem; line-height: 1.6; }
+  footer { text-align: center; margin-top: 22px; color: #8b8f99; font-size: .84rem; line-height: 1.6; }
   .spin { display: inline-block; animation: spin 1s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
 </style>
@@ -114,6 +114,18 @@
     <h2>⭐ Tus favoritas</h2>
     <div id="history"></div>
     <button class="btn btn2" id="clearHist">Borrar favoritas</button>
+  </div>
+
+  <div class="card">
+    <h2>💡 Consejos: cómo empezar la plática</h2>
+    <p class="hint" style="margin-top:0">El primer mensaje decide si te contesta o te deja en visto. La regla de oro: nada de "hola" seco. Comenta algo de su foto o su perfil, con humor y una pregunta fácil de responder.</p>
+    <div class="reply"><p><b>1. Comenta su foto, no su cuerpo.</b> "Esa foto en la playa se ve de otro nivel 😎 ¿es de vacaciones o vives cerca del mar?" Funciona porque es específico y termina en pregunta.</p></div>
+    <div class="reply"><p><b>2. Pregunta de dos opciones.</b> "Pregunta seria: ¿equipo tacos al pastor o equipo pizza? De tu respuesta depende todo 😏" Es fácil de contestar y abre debate juguetón.</p></div>
+    <div class="reply"><p><b>3. Humor sobre ti, no sobre ella.</b> "Confieso que practiqué este mensaje tres veces y aun así salió así 😅 ¿me das otra oportunidad o ya perdí?" La risa baja la guardia.</p></div>
+    <div class="reply"><p><b>4. Lo que NO debes hacer.</b> Nada de "hola hermosa", piropos exagerados, mandar 5 mensajes seguidos si no contesta, ni preguntar "¿por qué no contestas?". Un mensaje, y a esperar.</p></div>
+    <div class="reply"><p><b>5. Lee las señales.</b> Si responde con preguntas, emojis y mensajes largos, hay interés: sigue y sube el coqueteo poco a poco. Si responde "jaja", "sí", "ok" tres veces seguidas, no insistas: cambia de tema una vez o déjala en paz con clase.</p></div>
+    <div class="reply"><p><b>6. Del chat a la cita.</b> Cuando la plática fluya (risas, preguntas de vuelta), propón algo simple y con salida fácil: "Me caes bien por aquí, ¿qué tal un café esta semana y lo comprobamos en persona? ☕" Si dice que no, acepta con buena onda, sin rogar.</p></div>
+    <p class="hint">¿Ya te contestó y no sabes qué sigue? Sube la captura arriba y Flecha Cupido te da la respuesta. 🏹</p>
   </div>
 
   <button class="btn btn2" id="shareBtn">📤 Compartir Flecha Cupido</button>
