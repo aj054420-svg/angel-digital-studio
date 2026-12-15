@@ -56,6 +56,13 @@
   footer { text-align: center; margin-top: 22px; color: #8b8f99; font-size: .84rem; line-height: 1.6; }
   .spin { display: inline-block; animation: spin 1s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
+  .chatbox { max-height: 380px; overflow-y: auto; margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .msg { max-width: 88%; padding: 11px 14px; border-radius: 16px; font-size: .98rem; line-height: 1.45; white-space: pre-wrap; }
+  .msg.yo { align-self: flex-end; background: linear-gradient(90deg,#ff2e4d,#ff6a3d); color: #fff; border-bottom-right-radius: 4px; }
+  .msg.coach { align-self: flex-start; background: #23252c; border: 1px solid #3d3f47; border-bottom-left-radius: 4px; }
+  .chatrow { display: flex; gap: 8px; margin-top: 12px; }
+  .chatrow input { flex: 1; background: #23252c; border: 1px solid #3d3f47; border-radius: 12px; color: #f5f5f7; padding: 13px; font-size: 1rem; }
+  .chatrow button { background: linear-gradient(90deg,#ff2e4d,#ff6a3d); color: #fff; border: 0; border-radius: 12px; padding: 0 18px; font-weight: 800; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -117,17 +124,21 @@
   </div>
 
   <div class="card">
-    <h2>💡 Consejos según tu momento</h2>
-    <p class="hint" style="margin-top:0">Cada plática está en un punto distinto. Elige en cuál estás y te damos los consejos de esa etapa.</p>
+    <h2>💬 Tu coach de plática</h2>
+    <p class="hint" style="margin-top:0">Cuéntale tu situación y te aconseja según lo que vayas diciendo. Elige un momento para empezar o escribe directo.</p>
     <div class="tones" id="etapas">
-      <button class="tone etapa active" data-etapa="empezar">🌱 Empezar</button>
-      <button class="tone etapa" data-etapa="mantener">🔥 Mantenerla viva</button>
-      <button class="tone etapa" data-etapa="revivir">💀 Se está muriendo</button>
-      <button class="tone etapa" data-etapa="cita">☕ Invitarla a salir</button>
-      <button class="tone etapa" data-etapa="senales">👀 Leer señales</button>
+      <button class="tone etapa" data-inicio="Quiero empezar una conversación con una chica y no sé qué decirle primero.">🌱 Empezar</button>
+      <button class="tone etapa" data-inicio="Ya estoy platicando con una chica y quiero mantener viva la conversación.">🔥 Mantenerla viva</button>
+      <button class="tone etapa" data-inicio="La conversación con una chica se está muriendo, contesta cortante o tarda mucho.">💀 Se está muriendo</button>
+      <button class="tone etapa" data-inicio="Quiero invitar a salir a una chica con la que ya platico y no sé cómo ni cuándo.">☕ Invitarla a salir</button>
+      <button class="tone etapa" data-inicio="No sé si una chica está interesada en mí o solo es amable.">👀 Leer señales</button>
     </div>
-    <div id="consejos"></div>
-    <p class="hint">¿Ya te contestó y no sabes qué sigue? Sube la captura arriba y Flecha Cupido te da la respuesta. 🏹</p>
+    <div class="chatbox" id="chatbox"></div>
+    <div class="chatrow">
+      <input id="chatInput" type="text" placeholder="Cuéntame tu situación…" autocomplete="off">
+      <button id="chatSend">Enviar</button>
+    </div>
+    <p class="hint">El coach usa tus mismas claves gratis. ¿Ya te contestó y quieres la respuesta lista para copiar? Sube la captura arriba. 🏹</p>
   </div>
 
   <button class="btn btn2" id="shareBtn">📤 Compartir Flecha Cupido</button>
@@ -142,50 +153,63 @@
 <script>
 const $ = id => document.getElementById(id);
 
-const CONSEJOS = {
-  empezar: [
-    ['Nada de "hola" seco.', 'Comenta algo de su foto o perfil con humor y pregunta fácil: "Esa foto en la playa se ve de otro nivel 😎 ¿vacaciones o vives cerca del mar?"'],
-    ['Pregunta de dos opciones.', '"Pregunta seria: ¿equipo tacos al pastor o equipo pizza? De tu respuesta depende todo 😏" Fácil de contestar y abre debate juguetón.'],
-    ['Humor sobre ti, no sobre ella.', '"Confieso que practiqué este mensaje tres veces y aun así salió así 😅 ¿me das otra oportunidad o ya perdí?" La risa baja la guardia.'],
-    ['Un mensaje y a esperar.', 'Nada de piropos exagerados ni 5 mensajes seguidos. Si no contesta en un día, no insistas: el interés no se ruega.']
-  ],
-  mantener: [
-    ['Preguntas que abren historias.', 'Cambia el "¿qué haces?" por "¿qué fue lo mejor y lo peor de tu día?" Las respuestas largas crean conexión.'],
-    ['Recuerda detalles.', 'Si mencionó a su perro, su trabajo o un plan, pregúntale después cómo le fue. Nada enamora más que sentirse escuchada.'],
-    ['Coqueteo poco a poco.', 'Sube la intensidad de a un paso: un cumplido, una broma con doble sentido ligero, y observa si ella sigue el juego antes de subir más.'],
-    ['No seas interrogatorio.', 'Alterna: pregunta, cuenta algo tuyo, broma, pregunta. La plática es ping-pong, no entrevista de trabajo.']
-  ],
-  revivir: [
-    ['No preguntes "¿por qué no contestas?".', 'Eso presiona y aleja. Mejor entra con algo nuevo y ligero, como si nada: una foto, un meme o "vi esto y me acordé de ti".'],
-    ['Cambia el tema por completo.', 'Si la plática murió en un tema, no lo revivas: abre otro con energía. "Ok, cambio de tema radical: ¿cuál es tu talento más inútil? El mío es..."'],
-    ['Un solo intento, con clase.', 'Si después de revivirla sigue con "jaja" y "sí", suéltala. Insistir baja tu valor; retirarte con buena onda lo sube.'],
-    ['El silencio también comunica.', 'No contestes al instante siempre. Tener vida propia es atractivo; estar disponible 24/7 esperando su mensaje, no.']
-  ],
-  cita: [
-    ['Propón algo simple y con salida fácil.', '"Me caes bien por aquí, ¿qué tal un café esta semana y lo comprobamos en persona? ☕" Café o helado, lugar público, sin compromiso largo.'],
-    ['Da dos opciones de día.', '"¿Te queda mejor el jueves o el sábado?" Es más fácil decir sí a elegir día que a un sí/no en seco.'],
-    ['El momento correcto.', 'Cuando haya risas, preguntas de vuelta y plática fluida varios días. Ni al primer día (espanta) ni al mes (te vuelves su amigo de chat).'],
-    ['Si dice que no, buena onda.', '"Va, sin problema, aquí seguimos platicando 😊" Sin rogar ni enojarte. A veces un no es "todavía no", y tu reacción decide si habrá otra oportunidad.']
-  ],
-  senales: [
-    ['Señales de interés.', 'Te hace preguntas, manda mensajes largos, usa emojis, contesta rápido, te cuenta cosas personales o busca pretextos para seguir la plática. Ahí sí, avanza.'],
-    ['Señales de desinterés.', '"Jaja", "sí", "ok", tarda horas siempre y nunca pregunta nada de ti. Tres seguidas así: cambia de tema una vez o déjala en paz con clase.'],
-    ['La prueba del espejo.', 'Ella iguala tu energía: si tú coqueteas y ella coquetea de vuelta, hay camino. Si tú das 100 y ella da 10, no es timidez, es desinterés.'],
-    ['Respeta el no.', 'Si dice que tiene novio, que no busca nada o deja de contestar, acepta y sigue tu camino. La insistencia nunca convierte un no en sí, solo te hace ver mal.']
-  ]
-};
-function pintarConsejos(etapa) {
-  document.getElementById('consejos').innerHTML = CONSEJOS[etapa].map((c, i) =>
-    '<div class="reply"><p><b>' + (i + 1) + '. ' + c[0] + '</b> ' + c[1] + '</p></div>').join('');
-}
-document.querySelectorAll('.etapa').forEach(b => b.onclick = () => {
-  document.querySelectorAll('.etapa').forEach(x => x.classList.remove('active'));
-  b.classList.add('active');
-  pintarConsejos(b.dataset.etapa);
-});
-pintarConsejos('empezar');
 
 let tone = document.querySelector('#tones .tone.active').dataset.tone;
+
+// ---- Coach de plática (chat de consejos) ----
+const coachHistory = [];
+function pintarMsg(texto, quien) {
+  const div = document.createElement('div');
+  div.className = 'msg ' + quien;
+  div.textContent = texto;
+  $('chatbox').appendChild(div);
+  $('chatbox').scrollTop = $('chatbox').scrollHeight;
+  return div;
+}
+async function coachResponder() {
+  const sistema = 'Eres el coach de plática de Flecha Cupido: un amigo mexicano con experiencia ligando por chat, directo, con humor y sin sermones. El usuario te cuenta su situación y tú le das consejos prácticos y concretos según lo que vaya diciendo, en español mexicano natural. Reglas: respuestas cortas (máximo 5 renglones o 3 puntos breves), siempre con un ejemplo de mensaje listo para copiar cuando aplique, termina con una pregunta corta para seguir la plática contigo y afinar el consejo. Nada vulgar ni irrespetuoso; si ella dijo que no o tiene novio, aconseja respetar y soltar con clase. No inventes datos de la chica que el usuario no te haya dado.';
+  const key = localStorage.getItem('cupido_groq');
+  if (key) {
+    const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+      body: JSON.stringify({ model: 'openai/gpt-oss-120b', temperature: 0.8,
+        messages: [{ role: 'system', content: sistema }].concat(coachHistory) })
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error('Groq: ' + ((data.error && data.error.message) || res.status));
+    return data.choices[0].message.content.trim();
+  }
+  const transcript = coachHistory.map(m => (m.role === 'user' ? 'Usuario: ' : 'Coach: ') + m.content).join('\n');
+  return (await askGemini(sistema + '\n\nConversación hasta ahora:\n' + transcript + '\nCoach:')).trim();
+}
+async function enviarAlCoach(texto) {
+  if (!texto) return;
+  if (!localStorage.getItem('cupido_gemini') && !localStorage.getItem('cupido_groq')) {
+    pintarMsg('Primero pega tus claves gratis arriba 🔑 y vuelves, aquí te espero.', 'coach');
+    $('keysBox').open = true; $('keysBox').scrollIntoView({ behavior: 'smooth' });
+    return;
+  }
+  pintarMsg(texto, 'yo');
+  coachHistory.push({ role: 'user', content: texto });
+  const pensando = pintarMsg('🏹 Pensando…', 'coach');
+  $('chatSend').disabled = true;
+  try {
+    const respuesta = await coachResponder();
+    pensando.textContent = respuesta;
+    coachHistory.push({ role: 'assistant', content: respuesta });
+  } catch (e) {
+    pensando.textContent = 'No pude responder ahorita (' + e.message + '). Revisa tus claves o inténtalo de nuevo.';
+    coachHistory.pop();
+  }
+  $('chatSend').disabled = false;
+  $('chatbox').scrollTop = $('chatbox').scrollHeight;
+}
+$('chatSend').onclick = () => { const t = $('chatInput').value.trim(); $('chatInput').value = ''; enviarAlCoach(t); };
+$('chatInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('chatSend').click(); });
+document.querySelectorAll('.etapa').forEach(b => b.onclick = () => enviarAlCoach(b.dataset.inicio));
+pintarMsg('¡Qué onda! 🏹 Soy tu coach. Cuéntame: ¿en qué punto va tu plática con ella?', 'coach');
+
 let imageData = null;
 
 $('geminiKey').value = localStorage.getItem('cupido_gemini') || '';
