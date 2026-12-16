@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 82,
-    "movimiento": 48,
-    "tonos_llamada": 78,
-    "notificaciones": 62
+    "fondos": 84,
+    "movimiento": 49,
+    "tonos_llamada": 80,
+    "notificaciones": 64
   },
   "items": [
     {
@@ -496,6 +496,15 @@
       "tamano_bytes": 161317
     },
     {
+      "id": "fondo-autos-5-moto-costera",
+      "nombre": "Moto café racer en la costa al atardecer",
+      "categoria": "Autos",
+      "tipo": "fondo",
+      "url": "assets/fondos/autos-5-moto-costera.jpg",
+      "miniatura": "assets/fondos/autos-5-moto-costera.jpg",
+      "tamano_bytes": 441191
+    },
+    {
       "id": "fondo-espacio-1",
       "nombre": "Nebulosa violeta",
       "categoria": "Espacio",
@@ -566,6 +575,15 @@
       "url": "assets/fondos/animales-9-perrito-playa.jpg",
       "miniatura": "assets/fondos/animales-9-perrito-playa.jpg",
       "tamano_bytes": 616124
+    },
+    {
+      "id": "fondo-oceano-7-pez-payaso",
+      "nombre": "Pez payaso entre anémonas",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-7-pez-payaso.jpg",
+      "miniatura": "assets/fondos/oceano-7-pez-payaso.jpg",
+      "tamano_bytes": 406833
     },
     {
       "id": "fondo-espacio-3-planeta",
@@ -835,6 +853,16 @@
       "url": "assets/movimiento/chimenea-fuego.mp4",
       "miniatura": "assets/movimiento/chimenea-fuego.jpg",
       "tamano_bytes": 7673544,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-colibri-flores",
+      "nombre": "Colibrí libando flores",
+      "categoria": "Naturaleza",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/colibri-flores.mp4",
+      "miniatura": "assets/movimiento/colibri-flores.jpg",
+      "tamano_bytes": 1850736,
       "duracion_seg": 10.0
     },
     {
@@ -1628,6 +1656,16 @@
       "duracion_seg": 24.0
     },
     {
+      "id": "tono-electronica-25-latido-de-neon",
+      "nombre": "Latido de neón",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-25-latido-de-neon.mp3",
+      "miniatura": null,
+      "tamano_bytes": 341934,
+      "duracion_seg": 21.3
+    },
+    {
       "id": "tono-naturaleza-4-lluvia-bosque",
       "nombre": "Lluvia en el bosque",
       "categoria": "Naturaleza",
@@ -1876,6 +1914,16 @@
       "miniatura": null,
       "tamano_bytes": 300974,
       "duracion_seg": 18.8
+    },
+    {
+      "id": "tono-relajante-16-susurro-del-rio",
+      "nombre": "Susurro del río",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-16-susurro-del-rio.mp3",
+      "miniatura": null,
+      "tamano_bytes": 374535,
+      "duracion_seg": 23.3
     },
     {
       "id": "tono-clasico-5-vals-estrellas",
@@ -2328,6 +2376,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-64-destello-de-luna",
+      "nombre": "Destello de luna",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-64-destello-de-luna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 65245,
+      "duracion_seg": 4.0
+    },
+    {
       "id": "notif-notificaciones-1-ding",
       "nombre": "Ding",
       "categoria": "Notificaciones",
@@ -2406,6 +2464,16 @@
       "miniatura": null,
       "tamano_bytes": 41004,
       "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-63-gota-de-cristal",
+      "nombre": "Gota de cristal",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-63-gota-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 56886,
+      "duracion_seg": 3.5
     },
     {
       "id": "notif-notificaciones-53-gota-de-estrella",
