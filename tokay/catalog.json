@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 84,
-    "movimiento": 49,
-    "tonos_llamada": 80,
-    "notificaciones": 64
+    "fondos": 86,
+    "movimiento": 50,
+    "tonos_llamada": 82,
+    "notificaciones": 66
   },
   "items": [
     {
@@ -343,6 +343,15 @@
       "tamano_bytes": 550500
     },
     {
+      "id": "fondo-espacio-9-galaxia-espiral",
+      "nombre": "Galaxia espiral sobre mar de nubes",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-9-galaxia-espiral.jpg",
+      "miniatura": "assets/fondos/espacio-9-galaxia-espiral.jpg",
+      "tamano_bytes": 416595
+    },
+    {
       "id": "fondo-espacio-6-gato-astronauta",
       "nombre": "Gato astronauta entre estrellas",
       "categoria": "Espacio",
@@ -584,6 +593,15 @@
       "url": "assets/fondos/oceano-7-pez-payaso.jpg",
       "miniatura": "assets/fondos/oceano-7-pez-payaso.jpg",
       "tamano_bytes": 406833
+    },
+    {
+      "id": "fondo-animales-15-pinguino-aurora",
+      "nombre": "Pingüino emperador bajo la aurora",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-15-pinguino-aurora.jpg",
+      "miniatura": "assets/fondos/animales-15-pinguino-aurora.jpg",
+      "tamano_bytes": 388410
     },
     {
       "id": "fondo-espacio-3-planeta",
@@ -1243,6 +1261,16 @@
       "url": "assets/movimiento/tormenta-electrica.mp4",
       "miniatura": null,
       "tamano_bytes": 6185644,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-tren-bosque-nevado",
+      "nombre": "Tren entre bosque nevado al amanecer",
+      "categoria": "Invierno",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/tren-bosque-nevado.mp4",
+      "miniatura": "assets/movimiento/tren-bosque-nevado.jpg",
+      "tamano_bytes": 3809956,
       "duracion_seg": 10.0
     },
     {
@@ -2036,6 +2064,26 @@
       "duracion_seg": 18.0
     },
     {
+      "id": "tono-clasico-16-vals-del-amanecer-dorado",
+      "nombre": "Vals del amanecer dorado",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-16-vals-del-amanecer-dorado.mp3",
+      "miniatura": null,
+      "tamano_bytes": 412569,
+      "duracion_seg": 25.7
+    },
+    {
+      "id": "tono-electronica-26-vibra-de-medianoche",
+      "nombre": "Vibra de medianoche",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-26-vibra-de-medianoche.mp3",
+      "miniatura": null,
+      "tamano_bytes": 336501,
+      "duracion_seg": 21.0
+    },
+    {
       "id": "tono-electronica-11-vuelo-nocturno",
       "nombre": "Vuelo nocturno",
       "categoria": "Electrónica",
@@ -2114,6 +2162,16 @@
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-65-brillo-de-luciernaga",
+      "nombre": "Brillo de luciérnaga",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-65-brillo-de-luciernaga.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
     },
     {
       "id": "notif-notificaciones-35-brillo-de-luna",
@@ -2534,6 +2592,16 @@
       "miniatura": null,
       "tamano_bytes": 56886,
       "duracion_seg": 3.5
+    },
+    {
+      "id": "notif-notificaciones-66-nota-de-ambar",
+      "nombre": "Nota de ámbar",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-66-nota-de-ambar.mp3",
+      "miniatura": null,
+      "tamano_bytes": 61902,
+      "duracion_seg": 3.8
     },
     {
       "id": "notif-notificaciones-14-nota-magica",
