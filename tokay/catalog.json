@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 86,
-    "movimiento": 50,
-    "tonos_llamada": 82,
-    "notificaciones": 66
+    "fondos": 88,
+    "movimiento": 51,
+    "tonos_llamada": 84,
+    "notificaciones": 68
   },
   "items": [
+    {
+      "id": "fondo-naturaleza-13-arcoiris-canon",
+      "nombre": "Arcoíris sobre cañón rojo",
+      "categoria": "Naturaleza",
+      "tipo": "fondo",
+      "url": "assets/fondos/naturaleza-13-arcoiris-canon.jpg",
+      "miniatura": "assets/fondos/naturaleza-13-arcoiris-canon.jpg",
+      "tamano_bytes": 535062
+    },
     {
       "id": "fondo-desierto-1-atardecer",
       "nombre": "Atardecer en el desierto",
@@ -44,6 +53,15 @@
       "url": "assets/fondos/oceano-4-ballena-azul.jpg",
       "miniatura": "assets/fondos/oceano-4-ballena-azul.jpg",
       "tamano_bytes": 457199
+    },
+    {
+      "id": "fondo-fantasia-5-biblioteca-magica",
+      "nombre": "Biblioteca mágica entre nubes",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-5-biblioteca-magica.jpg",
+      "miniatura": "assets/fondos/fantasia-5-biblioteca-magica.jpg",
+      "tamano_bytes": 617993
     },
     {
       "id": "fondo-naturaleza-7-bosque-bambu",
@@ -1284,6 +1302,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-zorrito-patinando-lago",
+      "nombre": "Zorrito patinando en el lago",
+      "categoria": "Invierno",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/zorrito-patinando-lago.mp4",
+      "miniatura": "assets/movimiento/zorrito-patinando-lago.jpg",
+      "tamano_bytes": 2050053,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "tono-alarma-3-amanecer",
       "nombre": "Amanecer",
       "categoria": "Alarma",
@@ -1412,6 +1440,16 @@
       "miniatura": null,
       "tamano_bytes": 321036,
       "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-divertido-13-baile-del-zorrito",
+      "nombre": "Baile del zorrito",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-13-baile-del-zorrito.mp3",
+      "miniatura": null,
+      "tamano_bytes": 350293,
+      "duracion_seg": 21.8
     },
     {
       "id": "tono-divertido-2-bailecito",
@@ -1944,6 +1982,16 @@
       "duracion_seg": 18.8
     },
     {
+      "id": "tono-relajante-17-susurro-de-olas",
+      "nombre": "Susurro de olas al alba",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-17-susurro-de-olas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 427616,
+      "duracion_seg": 26.7
+    },
+    {
       "id": "tono-relajante-16-susurro-del-rio",
       "nombre": "Susurro del río",
       "categoria": "Relajante",
@@ -2244,6 +2292,16 @@
       "duracion_seg": 2.5
     },
     {
+      "id": "notif-notificaciones-67-campana-de-coral",
+      "nombre": "Campana de coral",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-67-campana-de-coral.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
+    },
+    {
       "id": "notif-notificaciones-21-campana-cristal",
       "nombre": "Campana de cristal",
       "categoria": "Notificaciones",
@@ -2422,6 +2480,16 @@
       "miniatura": null,
       "tamano_bytes": 41004,
       "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-68-destello-de-aurora",
+      "nombre": "Destello de aurora",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-68-destello-de-aurora.mp3",
+      "miniatura": null,
+      "tamano_bytes": 63573,
+      "duracion_seg": 3.9
     },
     {
       "id": "notif-notificaciones-55-destello-de-cristal",
